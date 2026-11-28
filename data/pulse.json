@@ -321,12 +321,12 @@
     {
       "cves_7d": 3330,
       "date": "2026-11-28",
-      "hn_llm": 28,
+      "hn_llm": 27,
       "hn_month": "November 2026",
       "hn_security": 42,
       "hn_total": 377,
       "kev_30d": 46
     }
   ],
-  "updated": "2026-11-28T10:31:56Z"
+  "updated": "2026-11-28T23:43:18Z"
 }
