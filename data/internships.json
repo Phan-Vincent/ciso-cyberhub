@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:43:24Z",
+  "generated_at": "2026-11-29T10:30:12Z",
   "items": [
     {
       "also_remote": false,
@@ -1246,7 +1246,7 @@
       "company": "Acuity Insurance",
       "id": "612e81e2-c670-4480-bb34-d840b958320e",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-11-21",
       "security": false,
       "sponsorship": "Other",
