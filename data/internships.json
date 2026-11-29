@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:32:07Z",
+  "generated_at": "2026-11-28T23:43:24Z",
   "items": [
     {
       "also_remote": false,
@@ -1013,24 +1013,6 @@
     },
     {
       "also_remote": false,
-      "category": "Hardware",
-      "city": "El Segundo",
-      "company": "RTX",
-      "id": "9836ddb1-23e2-48e9-a1d2-508f9e46ab0f",
-      "miles": 65,
-      "new": true,
-      "posted": "2026-11-24",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "FPGA Electrical Engineer Intern - Summer 2027",
-      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/FPGA-Electrical-Engineer-Intern--Summer-2027-_01890532",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Carson",
       "company": "GrayMatter Robotics",
@@ -1316,7 +1298,7 @@
       "company": "EP Wealth Advisors",
       "id": "513802ee-1c64-4abf-bab6-8b1bb6e754ec",
       "miles": 63,
-      "new": true,
+      "new": false,
       "posted": "2026-11-20",
       "security": false,
       "sponsorship": "Other",
@@ -1384,7 +1366,7 @@
       "company": "Wurl",
       "id": "51721c6e-7373-4e16-8508-6d390c350eb6",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-11-20",
       "security": false,
       "sponsorship": "Other",
@@ -1400,7 +1382,7 @@
       "company": "Ulteig",
       "id": "4cfcbda9-a456-478d-b056-40194e240ac7",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-11-20",
       "security": false,
       "sponsorship": "Other",
@@ -1418,7 +1400,7 @@
       "company": "Method",
       "id": "c1b5275b-0bf4-44a0-8adb-dbfdc54127d3",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-11-20",
       "security": false,
       "sponsorship": "Other",
@@ -1434,7 +1416,7 @@
       "company": "Method",
       "id": "3b2feb23-bb5c-496d-bb8d-a059ce89b288",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-11-20",
       "security": false,
       "sponsorship": "Other",
@@ -1623,24 +1605,6 @@
       "title": "Senior Inbound Product Manager Intern",
       "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161584449",
       "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "Amgen",
-      "id": "964f0600-3b5a-41d8-a620-3e3b83c7eba2",
-      "miles": null,
-      "new": false,
-      "posted": "2026-11-13",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "AI-Enabled Knowledge Graphs for Patient Journey Analytics Intern",
-      "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---Knowledge-Graph-Applications--Summer-2027-_R-260625",
-      "zone": "remote"
     },
     {
       "also_remote": false,
