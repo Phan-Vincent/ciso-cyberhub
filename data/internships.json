@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:43:16Z",
+  "generated_at": "2026-11-30T19:39:43Z",
   "items": [
     {
       "also_remote": false,
@@ -69,24 +69,6 @@
       "terms": [],
       "title": "AMS CAD Engineer Intern",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Irvine-CA/AMS-CAD-Engineer-Intern_2604571",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "Irvine",
-      "company": "Western Digital",
-      "id": "0590c67b-538d-436a-97a1-2344effdb7cb",
-      "miles": 45,
-      "new": false,
-      "posted": "2026-11-18",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Spring 2027"
-      ],
-      "title": "Software Engineering Intern",
-      "url": "https://jobs.smartrecruiters.com/WesternDigital/744000162353069",
       "zone": "near"
     },
     {
@@ -911,6 +893,22 @@
     },
     {
       "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Rochester Regional Health",
+      "id": "3c7a8890-4a68-4d74-aea1-3cf42ad70826",
+      "miles": null,
+      "new": true,
+      "posted": "2026-11-30",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Web Applications Co-op",
+      "url": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
       "category": "Product",
       "city": "Huntington Beach",
       "company": "Nikkiso",
@@ -1045,24 +1043,6 @@
       ],
       "title": "Product Management Intern",
       "url": "https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741/application?embed=true",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "San Diego",
-      "company": "Stantec",
-      "id": "93b72ea9-618d-4090-9692-e453b229d3a9",
-      "miles": 102,
-      "new": true,
-      "posted": "2026-11-23",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Data Scientist Intern - Water",
-      "url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009005",
       "zone": "region"
     },
     {
@@ -1343,24 +1323,6 @@
     },
     {
       "also_remote": false,
-      "category": "Hardware",
-      "city": "San Diego",
-      "company": "Philips",
-      "id": "d70972b0-ea56-4fb6-a644-d96a9ed13666",
-      "miles": 102,
-      "new": false,
-      "posted": "2026-11-20",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Electrical Engineer Intern",
-      "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Electrical-Engineer---San-Diego--CA---Summer-2027_594811",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Remote (US)",
       "company": "Wurl",
@@ -1622,24 +1584,6 @@
       ],
       "title": "Software Engineer Intern",
       "url": "https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942/application?embed=true",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "El Segundo",
-      "company": "The Aerospace Corporation",
-      "id": "2c35406a-a454-4de2-a3de-763af7d27d5d",
-      "miles": 65,
-      "new": false,
-      "posted": "2026-11-12",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Lidar Undergraduate Intern",
-      "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Lidar-Undergraduate-Intern_R017200",
       "zone": "region"
     },
     {
