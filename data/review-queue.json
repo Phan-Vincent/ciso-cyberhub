@@ -1303,10 +1303,87 @@
       "retrieved_at": "2026-11-23T18:41:11Z",
       "source": "https://api.github.com/search/repositories",
       "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "oss-slu/mithridatium",
+      "repository": "https://github.com/oss-slu/mithridatium",
+      "retrieved_at": "2026-11-30T19:39:51Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "fusepin/fusepin",
+      "repository": "https://github.com/fusepin/fusepin",
+      "retrieved_at": "2026-11-30T19:39:51Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "Lunixizm0/Advisory-RSS",
+      "repository": "https://github.com/Lunixizm0/Advisory-RSS",
+      "retrieved_at": "2026-11-30T19:39:51Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "Lennolium/swiftGuard",
+      "repository": "https://github.com/Lennolium/swiftGuard",
+      "retrieved_at": "2026-11-30T19:39:51Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "microsoft/PyRIT",
+      "repository": "https://github.com/microsoft/PyRIT",
+      "retrieved_at": "2026-11-30T19:39:51Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "nightfall-wizard/wizard-verification-protocol",
+      "repository": "https://github.com/nightfall-wizard/wizard-verification-protocol",
+      "retrieved_at": "2026-11-30T19:39:51Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "holos-run/distro",
+      "repository": "https://github.com/holos-run/distro",
+      "retrieved_at": "2026-11-30T19:39:51Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "apiverve/cvelookup-api",
+      "repository": "https://github.com/apiverve/cvelookup-api",
+      "retrieved_at": "2026-11-30T19:39:51Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "ricfulop/cbash",
+      "repository": "https://github.com/ricfulop/cbash",
+      "retrieved_at": "2026-11-30T19:39:51Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
     }
   ],
-  "errors": [],
-  "last_attempt": "2026-11-23T18:41:11Z",
+  "errors": [
+    {
+      "error": "Redirect requires source configuration review",
+      "id": "chainsaw"
+    }
+  ],
+  "last_attempt": "2026-11-30T19:39:51Z",
   "updates": [
     {
       "changes": {
@@ -1349,15 +1426,15 @@
         "archived": false,
         "license_signal": "NOASSERTION",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-09T14:49:03Z",
+        "pushed_at": "2026-11-30T10:53:44Z",
         "release": null,
         "renamed": false,
         "repository": "https://github.com/kevoreilly/CAPEv2",
-        "stars_signal": 3671
+        "stars_signal": 3726
       },
       "id": "capev2",
       "last_verified": null,
-      "retrieved_at": "2026-11-09T16:47:45Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/kevoreilly/CAPEv2",
       "status": "pending-review"
@@ -1385,15 +1462,15 @@
         "archived": false,
         "license_signal": "GPL-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-06T18:46:33Z",
-        "release": "clamav-1.5.4",
+        "pushed_at": "2026-11-25T16:48:15Z",
+        "release": "clamav-1.5.5",
         "renamed": false,
         "repository": "https://github.com/Cisco-Talos/clamav",
-        "stars_signal": 7532
+        "stars_signal": 7771
       },
       "id": "clamav",
       "last_verified": null,
-      "retrieved_at": "2026-11-09T16:47:45Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/Cisco-Talos/clamav",
       "status": "pending-review"
@@ -1403,15 +1480,15 @@
         "archived": false,
         "license_signal": "MIT",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-16T16:19:16Z",
+        "pushed_at": "2026-11-30T17:10:29Z",
         "release": "v1.8.2",
         "renamed": false,
         "repository": "https://github.com/crowdsecurity/crowdsec",
-        "stars_signal": 15648
+        "stars_signal": 15864
       },
       "id": "crowdsec",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/crowdsecurity/crowdsec",
       "status": "pending-review"
@@ -1421,15 +1498,15 @@
         "archived": false,
         "license_signal": "GPL-3.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-03T14:51:27Z",
+        "pushed_at": "2026-11-27T10:56:21Z",
         "release": "v2.5.0",
         "renamed": false,
         "repository": "https://github.com/rizinorg/cutter",
-        "stars_signal": 20185
+        "stars_signal": 20293
       },
       "id": "cutter",
       "last_verified": null,
-      "retrieved_at": "2026-11-09T16:47:45Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/rizinorg/cutter",
       "status": "pending-review"
@@ -1475,15 +1552,15 @@
         "archived": false,
         "license_signal": "Apache-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-06T23:26:29Z",
+        "pushed_at": "2026-11-30T15:39:41Z",
         "release": "v0.17.1",
         "renamed": false,
         "repository": "https://github.com/NVIDIA/garak",
-        "stars_signal": 9964
+        "stars_signal": 10258
       },
       "id": "garak",
       "last_verified": null,
-      "retrieved_at": "2026-11-09T16:47:45Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/NVIDIA/garak",
       "status": "pending-review"
@@ -1547,15 +1624,15 @@
         "archived": false,
         "license_signal": "AGPL-3.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-09T09:41:08Z",
-        "release": "v4.3.1",
+        "pushed_at": "2026-11-30T05:16:50Z",
+        "release": "v4.5.0",
         "renamed": false,
         "repository": "https://github.com/Yamato-Security/hayabusa",
-        "stars_signal": 3447
+        "stars_signal": 3527
       },
       "id": "hayabusa",
       "last_verified": null,
-      "retrieved_at": "2026-11-09T16:47:45Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/Yamato-Security/hayabusa",
       "status": "pending-review"
@@ -1565,15 +1642,15 @@
         "archived": false,
         "license_signal": "MIT",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-16T16:14:01Z",
-        "release": "0.3.290",
+        "pushed_at": "2026-11-30T19:19:03Z",
+        "release": "0.3.292",
         "renamed": false,
         "repository": "https://github.com/UKGovernmentBEIS/inspect_ai",
-        "stars_signal": 3265
+        "stars_signal": 3374
       },
       "id": "inspect-ai",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/UKGovernmentBEIS/inspect_ai",
       "status": "pending-review"
@@ -1583,15 +1660,15 @@
         "archived": false,
         "license_signal": "NOASSERTION",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-08T08:46:27Z",
+        "pushed_at": "2026-11-30T11:32:16Z",
         "release": "2.8.0",
         "renamed": false,
         "repository": "https://github.com/keepassxreboot/keepassxc",
-        "stars_signal": 29884
+        "stars_signal": 30290
       },
       "id": "keepassxc",
       "last_verified": null,
-      "retrieved_at": "2026-11-09T16:47:45Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/keepassxreboot/keepassxc",
       "status": "pending-review"
@@ -1691,15 +1768,15 @@
         "archived": false,
         "license_signal": "MIT",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-09T16:41:04Z",
+        "pushed_at": "2026-11-30T13:47:02Z",
         "release": "v3.11.1",
         "renamed": false,
         "repository": "https://github.com/projectdiscovery/nuclei",
-        "stars_signal": 32727
+        "stars_signal": 33462
       },
       "id": "nuclei",
       "last_verified": null,
-      "retrieved_at": "2026-11-09T16:47:45Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/projectdiscovery/nuclei",
       "status": "pending-review"
@@ -1763,15 +1840,15 @@
         "archived": false,
         "license_signal": "GPL-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-09T13:27:59Z",
-        "release": "v23.52.9",
+        "pushed_at": "2026-11-30T15:00:18Z",
+        "release": "v23.52.14",
         "renamed": false,
         "repository": "https://github.com/greenbone/openvas-scanner",
-        "stars_signal": 4933
+        "stars_signal": 4974
       },
       "id": "openvas",
       "last_verified": null,
-      "retrieved_at": "2026-11-09T16:47:45Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/greenbone/openvas-scanner",
       "status": "pending-review"
@@ -1817,15 +1894,15 @@
         "archived": false,
         "license_signal": "NOASSERTION",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-15T15:38:18Z",
+        "pushed_at": "2026-11-29T17:59:17Z",
         "release": "v6.6",
         "renamed": false,
         "repository": "https://github.com/pi-hole/pi-hole",
-        "stars_signal": 62058
+        "stars_signal": 62306
       },
       "id": "pi-hole",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/pi-hole/pi-hole",
       "status": "pending-review"
@@ -1835,15 +1912,15 @@
         "archived": false,
         "license_signal": "MIT",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-09T16:35:50Z",
-        "release": "0.125.1",
+        "pushed_at": "2026-11-30T19:21:10Z",
+        "release": "code-scan-action-0.2.3",
         "renamed": false,
         "repository": "https://github.com/promptfoo/promptfoo",
-        "stars_signal": 26993
+        "stars_signal": 27858
       },
       "id": "promptfoo",
       "last_verified": null,
-      "retrieved_at": "2026-11-09T16:47:45Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/promptfoo/promptfoo",
       "status": "pending-review"
@@ -1875,11 +1952,11 @@
         "release": null,
         "renamed": false,
         "repository": "https://github.com/Azure/PyRIT",
-        "stars_signal": 127
+        "stars_signal": 128
       },
       "id": "pyrit",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/Azure/PyRIT",
       "status": "pending-review"
@@ -1889,15 +1966,15 @@
         "archived": false,
         "license_signal": "NOASSERTION",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-09T16:22:14Z",
+        "pushed_at": "2026-11-30T18:39:51Z",
         "release": "6.2.6",
         "renamed": false,
         "repository": "https://github.com/radareorg/radare2",
-        "stars_signal": 25375
+        "stars_signal": 25541
       },
       "id": "radare2",
       "last_verified": null,
-      "retrieved_at": "2026-11-09T16:47:45Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/radareorg/radare2",
       "status": "pending-review"
@@ -1997,15 +2074,15 @@
         "archived": false,
         "license_signal": "GPL-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-15T18:42:15Z",
+        "pushed_at": "2026-11-30T15:02:44Z",
         "release": "suricata-8.0.8",
         "renamed": false,
         "repository": "https://github.com/OISF/suricata",
-        "stars_signal": 6898
+        "stars_signal": 6961
       },
       "id": "suricata",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/OISF/suricata",
       "status": "pending-review"
@@ -2087,15 +2164,15 @@
         "archived": false,
         "license_signal": "AGPL-3.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-09T07:12:18Z",
-        "release": "v3.99.8",
+        "pushed_at": "2026-11-30T19:02:18Z",
+        "release": "v3.100.1",
         "renamed": false,
         "repository": "https://github.com/trufflesecurity/trufflehog",
-        "stars_signal": 29058
+        "stars_signal": 29815
       },
       "id": "trufflehog",
       "last_verified": null,
-      "retrieved_at": "2026-11-09T16:47:45Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/trufflesecurity/trufflehog",
       "status": "pending-review"
@@ -2141,15 +2218,15 @@
         "archived": false,
         "license_signal": "NOASSERTION",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-16T16:16:19Z",
-        "release": "v4.14.10",
+        "pushed_at": "2026-11-30T19:37:33Z",
+        "release": "v4.14.11",
         "renamed": false,
         "repository": "https://github.com/wazuh/wazuh",
-        "stars_signal": 17770
+        "stars_signal": 17999
       },
       "id": "wazuh",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/wazuh/wazuh",
       "status": "pending-review"
@@ -2159,15 +2236,15 @@
         "archived": false,
         "license_signal": "GPL-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-16T16:04:56Z",
+        "pushed_at": "2026-11-30T17:13:05Z",
         "release": null,
         "renamed": false,
         "repository": "https://github.com/wireshark/wireshark",
-        "stars_signal": 10230
+        "stars_signal": 10413
       },
       "id": "wireshark",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/wireshark/wireshark",
       "status": "pending-review"
@@ -2213,15 +2290,15 @@
         "archived": false,
         "license_signal": "NOASSERTION",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-16T16:05:48Z",
+        "pushed_at": "2026-11-30T19:34:02Z",
         "release": "v9.0.1",
         "renamed": false,
         "repository": "https://github.com/zeek/zeek",
-        "stars_signal": 8247
+        "stars_signal": 8302
       },
       "id": "zeek",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-11-30T19:39:51Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/zeek/zeek",
       "status": "pending-review"

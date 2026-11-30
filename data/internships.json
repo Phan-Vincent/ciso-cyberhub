@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:22:23Z",
+  "generated_at": "2026-11-30T11:43:16Z",
   "items": [
     {
       "also_remote": false,
@@ -1192,7 +1192,7 @@
       "company": "Neros Technologies",
       "id": "c2b3d6cb-a6e8-4677-b5cb-24255710302d",
       "miles": 63,
-      "new": true,
+      "new": false,
       "posted": "2026-11-22",
       "security": false,
       "sponsorship": "Other",
@@ -2980,24 +2980,6 @@
       "terms": [],
       "title": "Research Intern - Efficient Deep Learning",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Efficient-Deep-Learning---2027_JR2025478",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Remote (US)",
-      "company": "Oregon State University",
-      "id": "7cb846f0-4e40-4dae-a481-dbc9848337d9",
-      "miles": null,
-      "new": false,
-      "posted": "2026-10-05",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Fall 2026"
-      ],
-      "title": "Student Developer Intern - CASS Software Development Group",
-      "url": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-Developer---CASS-Software-Development-Group_JR0001296",
       "zone": "remote"
     },
     {
