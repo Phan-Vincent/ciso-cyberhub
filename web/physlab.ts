@@ -412,9 +412,14 @@ function itemGlyph(p: Placement): string {
 }
 
 /** Replace an SVG group's content with drawing markup generated in this file (XML parser: never runs scripts). */
+// The page CSP requires Trusted Types, so this is the only place a string becomes markup, behind one named policy.
+type TTPolicy = { createHTML: (s: string) => string };
+const svgPolicy: TTPolicy | undefined = (globalThis as { trustedTypes?: { createPolicy: (n: string, r: TTPolicy) => TTPolicy } }).trustedTypes?.createPolicy('cyberhub-svg', {
+  createHTML: (s: string) => { if (/<script|<foreignObject|\son[a-z]+\s*=|javascript:|href\s*=/i.test(s)) throw new Error('unexpected markup'); return s; } });
 function svgSet(g: Element, markup: string) {
-  if (/<script|\son[a-z]+\s*=|javascript:/i.test(markup)) throw new Error('unexpected markup');
-  const doc = new DOMParser().parseFromString(`<svg xmlns="${NS}">${markup}</svg>`, 'image/svg+xml');
+  if (/<script|<foreignObject|\son[a-z]+\s*=|javascript:|href\s*=/i.test(markup)) throw new Error('unexpected markup');
+  const src = `<svg xmlns="${NS}">${markup}</svg>`;
+  const doc = new DOMParser().parseFromString((svgPolicy ? svgPolicy.createHTML(src) : src) as string, 'image/svg+xml');
   g.replaceChildren(...Array.from(doc.documentElement.childNodes).map(n => document.importNode(n, true)));
 }
 type Kid = Node | string | null | false | undefined;

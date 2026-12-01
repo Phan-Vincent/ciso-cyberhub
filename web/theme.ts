@@ -1,9 +1,10 @@
-// Runs before first paint. The theme follows the visitor's system setting: blue on near-black in dark
-// mode, blue and ink on paper in light mode. It updates live if the system setting changes.
-const mq = matchMedia('(prefers-color-scheme: light)');
-const apply = () => { document.documentElement.dataset.theme = mq.matches ? 'light' : 'dark'; };
-apply();
-mq.addEventListener?.('change', apply);
-document.documentElement.dataset.themeSource = 'system';
+// Runs before first paint. CyberHub is dark only: blue on a cool near-black, whatever the system setting.
+document.documentElement.dataset.theme = 'dark';
+document.documentElement.dataset.themeSource = 'fixed';
 document.documentElement.classList.add('js');
 try { localStorage.removeItem('cyberhub:theme'); } catch { /* ignore */ }
+// Clickjacking guard for hosts that cannot send frame-ancestors: never render inside someone else's frame.
+if (window.top !== window.self) {
+  document.documentElement.style.setProperty('display', 'none', 'important');
+  try { window.top!.location.href = window.self.location.href; } catch { /* cross-origin frame: stay hidden */ }
+}
