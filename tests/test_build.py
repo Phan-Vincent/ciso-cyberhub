@@ -89,12 +89,13 @@ class BuildTests(unittest.TestCase):
         self.assertIn('/assets/geo/ne_110m_countries.json',js)
         for label in ('SIMULATED / ATTACK PATHS','SCENARIO 01 · NOT LIVE TELEMETRY','NODES 08 / ARCS 05','ILLUSTRATIVE EXERCISE'):
             self.assertNotIn(label,js)
-    def test_theme_follows_the_system(self):
+    def test_site_is_dark_only(self):
         html=(ROOT/'dist/index.html').read_text()
         self.assertNotIn('id="theme"',html)
-        self.assertIn('<meta name="color-scheme" content="dark light">',html)
+        self.assertIn('<html lang="en" data-theme="dark">',html)
+        self.assertIn('<meta name="color-scheme" content="dark">',html)
         theme=(ROOT/'web/theme.ts').read_text()
-        self.assertIn("prefers-color-scheme: light",theme)
+        self.assertNotIn("prefers-color-scheme",theme)
     def test_endorsement_sentence_matches_config(self):
         home=(ROOT/'dist/index.html').read_text()
         self.assertIn('Not affiliated with any university, club or certification provider.',home)
