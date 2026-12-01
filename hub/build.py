@@ -188,10 +188,10 @@ class Site:
                 +''.join(f'<div><h2>{self.a(label,landing)}</h2>'+''.join(self.a(t,p) for t,p,d in kids[:4])+(self.a('More →',landing,'foot-all') if len(kids)>4 else '')+'</div>' for key,label,landing,desc,kids in self.SECTIONS)+
                 f'<div><h2>Project</h2>{self.a("Your account","/account/")}{self.a("Contribute","/contribute/")}{self.a("About and privacy","/about/")}'+(f'<a href="mailto:{E(self.config["contact_email"])}">{E(self.config["contact_email"])}</a>' if self.config.get("contact_email") else '')+'</div></div>'
                 f'<div class="foot-base wrap label"><span>CyberHub release 0.1.0</span><span>{E(self.config["affiliation"])}</span><span>Software MIT · lessons CC BY 4.0</span></div></footer>')
-        doc=(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{E(description or title)}"><meta name="referrer" content="strict-origin-when-cross-origin">'
+        doc=(f'<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{E(description or title)}"><meta name="referrer" content="strict-origin-when-cross-origin">'
              f'{self.social(path,title,description)}'
-             f'<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'self\'; style-src \'self\'; img-src \'self\' data:; font-src \'self\'; connect-src \'self\'{(" "+CSP_CONNECT) if module=="resume" else ""}{" https://earthquake.usgs.gov" if module=="gislab" else ""}{(" "+sb_url+" "+sb_url.replace("https://","wss://")) if sb_url else ""}; base-uri \'none\'; form-action \'none\'; object-src \'none\'">'
-             f'<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f1efe9" media="(prefers-color-scheme: light)"><meta name="color-scheme" content="dark light"><title>{E(title)} · {E(self.config["name"])}</title>{canonical}'
+             f'<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'self\'; style-src \'self\'; img-src \'self\' data:; font-src \'self\'; connect-src \'self\'{(" "+CSP_CONNECT) if module=="resume" else ""}{" https://earthquake.usgs.gov" if module=="gislab" else ""}{(" "+sb_url+" "+sb_url.replace("https://","wss://")) if sb_url else ""}; base-uri \'none\'; form-action \'none\'; object-src \'none\'; frame-src \'none\'; worker-src \'none\'; manifest-src \'self\'; require-trusted-types-for \'script\'; trusted-types cyberhub-svg">'
+             f'<meta name="theme-color" content="#0e1014"><meta name="color-scheme" content="dark"><title>{E(title)} · {E(self.config["name"])}</title>{canonical}'
              f'<link rel="icon" href="{b}/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{b}{self.BRAND}cyberhub-app-icon.svg">'
              f'<link rel="preload" href="{b}/assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>'
              f'<link rel="stylesheet" href="{b}/assets/site.css?v={ASSET_V}"><script src="{b}/assets/theme.js?v={ASSET_V}"></script><script src="{b}/assets/vendor/lenis.min.js?v={ASSET_V}" defer></script><script type="module" src="{b}/assets/app.js?v={ASSET_V}"></script>'+(f'<script type="module" src="{b}/assets/{module}.js?v={ASSET_V}"></script>' if module else '')+(f'<script type="module" src="{b}/assets/account.js?v={ASSET_V}"></script>' if sb_url and module!='account' else '')+'</head>'
@@ -445,11 +445,42 @@ class Site:
             (self.out/'assets'/f'{name}.json').write_text(json.dumps(data,ensure_ascii=False))
         self.page('/404/','Page not found',self.heading('This page is not here.','Use search or the main navigation to find a learning resource.')+self.a('Return home','/','button primary'))
         shutil.copyfile(self.out/'404/index.html',self.out/'404.html');(self.out/'.nojekyll').touch()
+        write_host_security(self)
         if self.site_url:
             sitemap='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+E(self.site_url+self.base+p)+'</loc></url>'for p in self.paths if p!='/404/')+'</urlset>'
             (self.out/'sitemap.xml').write_text(sitemap)
         (self.out/'robots.txt').write_text('User-agent: *\n'+('Allow: /\nSitemap: '+self.site_url+self.base+'/sitemap.xml\n'if self.site_url else'Disallow: /\n'))
         print(json.dumps({'pages':len(self.paths),'base_path':self.base,'output_bytes':sum(p.stat().st_size for p in self.out.rglob('*')if p.is_file()and' 'not in p.name),'network_requests':0}))
 
+
+# Response headers for hosts that read a _headers file (Cloudflare Pages, Netlify). Each page's own
+# meta CSP still does the heavy lifting; these add what a meta tag cannot: framing, sniffing, HSTS.
+SECURITY_HEADERS = {
+    'Content-Security-Policy': "frame-ancestors 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests",
+    'Strict-Transport-Security': 'max-age=31536000; includeSubDomains',
+    'X-Content-Type-Options': 'nosniff',
+    'X-Frame-Options': 'DENY',
+    'Referrer-Policy': 'strict-origin-when-cross-origin',
+    'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()',
+    'Cross-Origin-Opener-Policy': 'same-origin',
+    'Cross-Origin-Resource-Policy': 'same-origin',
+}
+
+
+def write_host_security(site) -> None:
+    lines = ['/*'] + [f'  {k}: {v}' for k, v in SECURITY_HEADERS.items()]
+    lines += ['', '/assets/*', '  Cache-Control: public, max-age=86400']
+    (site.out / '_headers').write_text('\n'.join(lines) + '\n')
+    contact = site.config.get('contact_email', '')
+    if contact:
+        wk = site.out / '.well-known'
+        wk.mkdir(exist_ok=True)
+        (wk / 'security.txt').write_text(f'Contact: mailto:{contact}\nExpires: {SECURITY_TXT_EXPIRES}\nPreferred-Languages: en\nPolicy: https://github.com/Phan-Vincent/ciso-cyberhub/blob/main/SECURITY.md\n')
+
+
+SECURITY_TXT_EXPIRES = '2027-11-30T00:00:00Z'
+
+
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--base');args=p.parse_args();Site(args.base).build()
+
