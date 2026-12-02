@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:34:46Z",
+  "generated_at": "2026-12-02T05:02:50Z",
   "items": [
     {
       "also_remote": false,
@@ -44,7 +44,7 @@
       "company": "Blizzard Entertainment",
       "id": "18fb7fb1-2e9a-4339-bab0-009982dfb6c8",
       "miles": 45,
-      "new": true,
+      "new": false,
       "posted": "2026-11-24",
       "security": false,
       "sponsorship": "Other",
@@ -380,6 +380,22 @@
       "category": "AI/ML/Data",
       "city": "Irvine",
       "company": "Google",
+      "id": "9850b5dd-6e6b-4fb0-81b2-240f12f59dd7",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-09-14",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Student Researcher",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/134313315235963590",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Irvine",
+      "company": "Google",
       "id": "747b784e-260a-408e-9aaa-b44aae10b4e9",
       "miles": 45,
       "new": false,
@@ -524,78 +540,6 @@
     {
       "also_remote": false,
       "category": "AI/ML/Data",
-      "city": "Chino",
-      "company": "Edison International",
-      "id": "23a5a6a6-47fc-41cf-8936-946b702be2cd",
-      "miles": 24,
-      "new": false,
-      "posted": "2026-09-01",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Software/Data Engineering Intern",
-      "url": "https://apply.edisoncareers.com/job/Chino-2027-Summer-Internship-SoftwareData-Engineering-(Chino)-CA-91710/1424663800/?ats=successfactors",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Pomona",
-      "company": "Edison International",
-      "id": "7a58365b-0d72-4b0c-8094-fa29ec18b560",
-      "miles": 26,
-      "new": false,
-      "posted": "2026-09-01",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Data Analytics Intern - Data Science - Applied Math",
-      "url": "https://apply.edisoncareers.com/job/Rosemead-2027-Summer-Internship-Data-AnalyticsScienceApplied-Math-(PomonaRosemead)-CA-91770/1425207700/?ats=successfactors",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Pomona",
-      "company": "Edison International",
-      "id": "cf498cbc-375c-45ec-8f68-334ce9a2d7d0",
-      "miles": 26,
-      "new": false,
-      "posted": "2026-09-01",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Data Analytics Intern - Data Science/Applied Math",
-      "url": "https://apply.edisoncareers.com/job/Rosemead-2027-Summer-Internship-Data-AnalyticsScienceApplied-Math-(PomonaRosemead)-1-CA-91770/1425208900/?ats=successfactors",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Fullerton",
-      "company": "Edison International",
-      "id": "eac0d398-9f96-4736-880f-8b8bd6a17886",
-      "miles": 41,
-      "new": false,
-      "posted": "2026-09-01",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Summer Internship - Data Analytics/Science/Applied Math",
-      "url": "https://apply.edisoncareers.com/job/Westminster-2027-Summer-Internship-Data-AnalyticsScienceApplied-Math-Santa-AnaWestminsterIrvineFullerton-CA-92683-5240/1425175800/?ats=successfactors",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
       "city": "Redlands",
       "company": "Esri",
       "id": "c6fcfa7b-64c5-438b-b327-e3f5af651cac",
@@ -717,22 +661,6 @@
       ],
       "title": "Software Engineer Intern/Co-op",
       "url": "https://boards.greenhouse.io/spacex/jobs/8621756002",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Irvine",
-      "company": "Google",
-      "id": "1af2873b-32c5-4dac-9ccb-9af00aa0c9a3",
-      "miles": 45,
-      "new": false,
-      "posted": "2026-07-20",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Student Researcher",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/83535564552184518",
       "zone": "near"
     },
     {
@@ -874,6 +802,76 @@
       "title": "Software Engineering Intern - Software Tools and Assurance",
       "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Engineering-Grad-Intern_R016753",
       "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "San Diego",
+      "company": "ASML",
+      "id": "e58b2d10-3f41-485d-99f7-465da01af38c",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-01",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Test Bench Automation Intern",
+      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Test-Bench-Automation_J-00359232",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "San Diego",
+      "company": "ASML",
+      "id": "56e1dfac-300d-4571-981a-cbd476545e9c",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-01",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Virtual Training Simulation Engineering Intern - Virtual Training Development",
+      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "San Diego",
+      "company": "ASML",
+      "id": "09883111-1a30-42d3-96e7-8e745b882866",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-01",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Operational Efficiency Engineer Intern",
+      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Centene",
+      "id": "1610316b-579d-40b3-a857-abc0331c2c4b",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-01",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Community Impact Data & Reporting Intern",
+      "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Intern--Undergraduate---Summer-_1674027",
+      "zone": "remote"
     },
     {
       "also_remote": false,
@@ -1122,7 +1120,7 @@
       "company": "Seasats",
       "id": "3c53fcff-20c6-413f-a5dc-2c5080cdf728",
       "miles": 102,
-      "new": true,
+      "new": false,
       "posted": "2026-11-23",
       "security": false,
       "sponsorship": "Other",
@@ -1226,7 +1224,7 @@
       "company": "Blueprint AI (Mental Health)",
       "id": "5e5339f2-ae06-4a87-8ccb-aaeb76d60882",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-11-23",
       "security": false,
       "sponsorship": "Other",
@@ -1234,60 +1232,6 @@
       "title": "Product Engineering Intern",
       "url": "https://apply.workable.com/blueprint-health/j/6C902886A5/apply",
       "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "Torrance",
-      "company": "Neros Technologies",
-      "id": "c2b3d6cb-a6e8-4677-b5cb-24255710302d",
-      "miles": 63,
-      "new": false,
-      "posted": "2026-11-22",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Firmware/Embedded Software Engineer Intern",
-      "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5278981007",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Torrance",
-      "company": "Neros Technologies",
-      "id": "cc0456f2-4b03-4d99-8bb3-90e5b9259771",
-      "miles": 63,
-      "new": false,
-      "posted": "2026-11-21",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Autonomy Intern",
-      "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5273167007",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "Torrance",
-      "company": "Neros Technologies",
-      "id": "9602bf3d-66e6-4284-abbb-5a93b37a12d1",
-      "miles": 63,
-      "new": false,
-      "posted": "2026-11-21",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Electrical Engineer Intern",
-      "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5273149007",
-      "zone": "region"
     },
     {
       "also_remote": false,
@@ -1321,24 +1265,6 @@
       "terms": [],
       "title": "Business Administration Intern",
       "url": "https://citjpl.wd5.myworkdayjobs.com/Jobs/job/JPL-Campus/Business-Administration-Academic-Part-time-Intern_R6311",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Product",
-      "city": "Huntington Beach",
-      "company": "TravisMathew",
-      "id": "c9b83bec-92da-48c2-9bc7-3f9565a83da5",
-      "miles": 53,
-      "new": false,
-      "posted": "2026-11-20",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Product Development Intern",
-      "url": "https://tcbrands.wd1.myworkdayjobs.com/TravisMathew-Careers/job/TM---HQ---Huntington-Beach/Summer-2027-Internship---Product-Development_JR2023-16922",
       "zone": "region"
     },
     {
@@ -1510,24 +1436,6 @@
       "title": "PhD Summer Intern",
       "url": "https://careers.andersen.com/jobs/8348?icims=1&lang=en-us",
       "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "San Diego",
-      "company": "ASML",
-      "id": "762e8fa0-1e10-49c5-8d3a-661cbc0f94e4",
-      "miles": 102,
-      "new": false,
-      "posted": "2026-11-17",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Optical Engineering Intern - Non Product Metrology",
-      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Optical-Engineering--Non-Product-Metrology_J-00355369",
-      "zone": "region"
     },
     {
       "also_remote": false,
@@ -2128,6 +2036,24 @@
     },
     {
       "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Leidos",
+      "id": "994390d2-e931-4203-9755-1169361ef34d",
+      "miles": null,
+      "new": false,
+      "posted": "2026-11-04",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Engineering & AI Intern",
+      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Software-Engineering---AI-Intern_R-00196220",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Remote (US)",
       "company": "Amgen",
@@ -2261,6 +2187,24 @@
       "title": "Product Management MBA Intern",
       "url": "https://jobs.ashbyhq.com/teamworks/13cc2066-5dfe-45ec-8064-3d7a20d9fc06/application?embed=true",
       "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "El Segundo",
+      "company": "RTX",
+      "id": "3f3c57d3-3d85-4024-9f7f-43350270aabf",
+      "miles": 65,
+      "new": false,
+      "posted": "2026-10-28",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Electrical Engineer Intern",
+      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Electrical-Engineering-Intern--Summer-2027-_01883292",
+      "zone": "region"
     },
     {
       "also_remote": false,
@@ -2630,24 +2574,6 @@
     },
     {
       "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "Amplify",
-      "id": "12643349-9dbf-44e4-96de-6f938fdd7979",
-      "miles": null,
-      "new": false,
-      "posted": "2026-10-19",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Data Analytics Intern",
-      "url": "https://jobs.ashbyhq.com/amplify/7b859cc1-1354-43c5-bbd4-0571e85f7c51/application?embed=true",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
       "category": "Software",
       "city": "Redondo Beach",
       "company": "Impulse Space",
@@ -2712,22 +2638,6 @@
       "terms": [],
       "title": "Research Engineer Intern - Video and Edge - Multimedia Lab",
       "url": "https://lifeattiktok.com/search/7696664743112788277",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "Aliso Viejo",
-      "company": "Indie",
-      "id": "07aad510-60aa-4f59-a810-1efbb9d74d6f",
-      "miles": 48,
-      "new": false,
-      "posted": "2026-10-14",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Applications Software Developer Intern",
-      "url": "https://www.indie.inc/careers/internships/current-openings/?gh_jid=5265696007",
       "zone": "region"
     },
     {
@@ -3232,24 +3142,6 @@
     },
     {
       "also_remote": false,
-      "category": "Hardware",
-      "city": "El Segundo",
-      "company": "AMCA",
-      "id": "0efc8582-bd30-4197-a5c3-cb1555baf0fd",
-      "miles": 65,
-      "new": false,
-      "posted": "2026-09-29",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Electrical Engineering Internship - Summer 2027",
-      "url": "https://job-boards.greenhouse.io/amca/jobs/4396690009",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Remote (US)",
       "company": "Risepoint",
@@ -3316,24 +3208,6 @@
       ],
       "title": "Software Engineer Intern",
       "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423330009",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "El Segundo",
-      "company": "The Aerospace Corporation",
-      "id": "8c93ba5d-c961-40fd-96f0-71e8be7211de",
-      "miles": 65,
-      "new": false,
-      "posted": "2026-09-28",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Winter 2026"
-      ],
-      "title": "Software Engineer Intern",
-      "url": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Software-Engineering-Grad-Intern_R016759",
       "zone": "region"
     },
     {
@@ -4254,24 +4128,6 @@
       "title": "Machine Learning Intern",
       "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Machine-Learning-Intern_R-71005",
       "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "Ancestry",
-      "id": "06b0612c-a611-422f-8305-6138964b2e4b",
-      "miles": null,
-      "new": false,
-      "posted": "2026-08-11",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2026"
-      ],
-      "title": "Machine Learning Engineer Co-op",
-      "url": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Machine-Learning-Engineer--Co-op_R003377",
-      "zone": "remote"
     },
     {
       "also_remote": false,
