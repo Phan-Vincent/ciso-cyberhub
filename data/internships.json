@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:39:43Z",
+  "generated_at": "2026-12-01T08:34:46Z",
   "items": [
     {
       "also_remote": false,
@@ -62,7 +62,7 @@
       "company": "Marvell",
       "id": "d2e00c17-9fa3-4e78-a384-aa59475552c8",
       "miles": 45,
-      "new": true,
+      "new": false,
       "posted": "2026-11-23",
       "security": false,
       "sponsorship": "Other",
@@ -228,22 +228,6 @@
       ],
       "title": "Library Science Co-op",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5278662007",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Irvine",
-      "company": "Trace3",
-      "id": "bf1f43e3-d62e-4bdd-954f-a48e648fa7ba",
-      "miles": 45,
-      "new": false,
-      "posted": "2026-10-21",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Data and Analytics Engineer Intern",
-      "url": "https://job-boards.greenhouse.io/trace3/jobs/8274818",
       "zone": "near"
     },
     {
@@ -893,6 +877,42 @@
     },
     {
       "also_remote": false,
+      "category": "Product",
+      "city": "San Diego",
+      "company": "Philips",
+      "id": "883f3578-6388-45b6-86ec-f8d88f86337b",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-11-30",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Upstream Marketing MBA Intern",
+      "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "San Diego",
+      "company": "ASML",
+      "id": "a0e15362-1362-49ad-8197-c9b8bb9060bd",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-11-30",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "AI & Computational Science Intern",
+      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--AI---Computational-Science--Virtual-Source_J-00359008",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
       "category": "Software",
       "city": "Remote (US)",
       "company": "Rochester Regional Health",
@@ -905,6 +925,40 @@
       "terms": [],
       "title": "Web Applications Co-op",
       "url": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "CareSource",
+      "id": "8048e503-59e2-4c77-8cc6-ed34bd08e038",
+      "miles": null,
+      "new": true,
+      "posted": "2026-11-30",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Engineer Intern",
+      "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Jonas Software",
+      "id": "db8fd6dd-e6c4-4c68-9a74-6e9a8d97dbf3",
+      "miles": null,
+      "new": true,
+      "posted": "2026-11-30",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Software Engineer Intern",
+      "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Software-Engineer---Intern_R55584",
       "zone": "remote"
     },
     {
@@ -1012,11 +1066,27 @@
     {
       "also_remote": false,
       "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Commence",
+      "id": "80859ca8-2166-4d47-a194-7ca02e9ad049",
+      "miles": null,
+      "new": true,
+      "posted": "2026-11-25",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Health Data Analyst Intern",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690996",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
       "city": "Carson",
       "company": "GrayMatter Robotics",
       "id": "542449da-e7d7-4289-a17e-c344f121c66a",
       "miles": 60,
-      "new": true,
+      "new": false,
       "posted": "2026-11-23",
       "security": false,
       "sponsorship": "Other",
@@ -1034,7 +1104,7 @@
       "company": "First Resonance",
       "id": "f991c7b0-97df-4f9d-a32d-33542afe619f",
       "miles": 65,
-      "new": true,
+      "new": false,
       "posted": "2026-11-23",
       "security": false,
       "sponsorship": "Other",
@@ -1070,7 +1140,7 @@
       "company": "ASML",
       "id": "4f0a732c-bdd5-450f-85fd-cf6472a424f1",
       "miles": 102,
-      "new": true,
+      "new": false,
       "posted": "2026-11-23",
       "security": false,
       "sponsorship": "Other",
@@ -1086,7 +1156,7 @@
       "company": "ASML",
       "id": "dde67f43-110e-4993-9e36-82631550eed4",
       "miles": 102,
-      "new": true,
+      "new": false,
       "posted": "2026-11-23",
       "security": false,
       "sponsorship": "Other",
@@ -1102,7 +1172,7 @@
       "company": "Lifeway",
       "id": "b5da85e0-f6ac-4b3c-965a-7f736c578129",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-11-23",
       "security": false,
       "sponsorship": "Other",
@@ -1120,7 +1190,7 @@
       "company": "Lifeway",
       "id": "f4ef9827-4f9e-4b9b-8359-e2c86ae192c9",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-11-23",
       "security": false,
       "sponsorship": "Other",
@@ -1138,7 +1208,7 @@
       "company": "Lifeway",
       "id": "371f3fc2-df75-4478-a3c1-902ce972609f",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-11-23",
       "security": false,
       "sponsorship": "Other",
@@ -2647,6 +2717,22 @@
     {
       "also_remote": false,
       "category": "Hardware",
+      "city": "Aliso Viejo",
+      "company": "Indie",
+      "id": "07aad510-60aa-4f59-a810-1efbb9d74d6f",
+      "miles": 48,
+      "new": false,
+      "posted": "2026-10-14",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Applications Software Developer Intern",
+      "url": "https://www.indie.inc/careers/internships/current-openings/?gh_jid=5265696007",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
       "city": "Costa Mesa",
       "company": "Anduril",
       "id": "7bb707f9-e94b-4f2d-8921-ee6d523213bc",
@@ -3050,6 +3136,24 @@
       ],
       "title": "Software Engineer Intern",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838577",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "CACI",
+      "id": "5db8bd0a-d6b5-46ef-b430-298959f57fe5",
+      "miles": null,
+      "new": false,
+      "posted": "2026-10-01",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Development/Engineer Intern",
+      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_332894-1",
       "zone": "remote"
     },
     {
@@ -3537,6 +3641,24 @@
       "title": "AI Scientist Intern",
       "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536",
       "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "CACI",
+      "id": "e772b664-062b-4315-9007-69460c23019c",
+      "miles": null,
+      "new": false,
+      "posted": "2026-09-14",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Engineer Intern - Summer 2027",
+      "url": "https://caci.wd1.myworkdayjobs.com/external/job/437-DENVER-CO/Cleared-Software-Engineer-Intern---Summer-2027_331999",
+      "zone": "remote"
     },
     {
       "also_remote": false,
