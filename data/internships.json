@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:02:50Z",
+  "generated_at": "2026-12-02T08:02:34Z",
   "items": [
     {
       "also_remote": false,
@@ -1303,22 +1303,6 @@
     },
     {
       "also_remote": false,
-      "category": "Hardware",
-      "city": "El Segundo",
-      "company": "The Aerospace Corporation",
-      "id": "0f7722a0-3929-40ca-971d-682b38935a87",
-      "miles": 65,
-      "new": false,
-      "posted": "2026-11-20",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Electronic Components Lab Intern",
-      "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Electronic-Components-Grad-Intern_R017284",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Remote (US)",
       "company": "Wurl",
@@ -1331,24 +1315,6 @@
       "terms": [],
       "title": "Data Engineer Intern",
       "url": "https://job-boards.greenhouse.io/wurljobs/jobs/4731130006",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "Ulteig",
-      "id": "4cfcbda9-a456-478d-b056-40194e240ac7",
-      "miles": null,
-      "new": false,
-      "posted": "2026-11-20",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "GIS Intern",
-      "url": "https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=06de9c99-c3f6-41e6-867e-05efb7cfa5fa",
       "zone": "remote"
     },
     {
@@ -3065,24 +3031,6 @@
       "title": "Software Development/Engineer Intern",
       "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_332894-1",
       "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "El Segundo",
-      "company": "AMCA",
-      "id": "9cb9b3d0-14d5-47cb-bd55-ce2ce7c5213e",
-      "miles": 65,
-      "new": false,
-      "posted": "2026-09-30",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Software Engineer Intern",
-      "url": "https://job-boards.greenhouse.io/amca/jobs/4425120009",
-      "zone": "region"
     },
     {
       "also_remote": false,
