@@ -1,6 +1,6 @@
 {
   "errors": [
-    "ai_papers_7d: HTTP 403"
+    "ai_papers_7d: HTTP 500"
   ],
   "series": [
     {
@@ -362,7 +362,16 @@
       "hn_security": 16,
       "hn_total": 121,
       "kev_30d": 44
+    },
+    {
+      "cves_7d": 5020,
+      "date": "2026-12-04",
+      "hn_llm": 38,
+      "hn_month": "December 2026",
+      "hn_security": 30,
+      "hn_total": 251,
+      "kev_30d": 44
     }
   ],
-  "updated": "2026-12-02T08:02:25Z"
+  "updated": "2026-12-04T09:42:56Z"
 }
