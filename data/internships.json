@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:10:24Z",
+  "generated_at": "2026-12-05T10:48:24Z",
   "items": [
     {
       "also_remote": false,
@@ -927,6 +927,126 @@
       "title": "Hardware Intern - Electrical - Embedded Systems",
       "url": "https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09/apply",
       "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "San Diego",
+      "company": "ASML",
+      "id": "6b8f7fe8-83f8-43d3-9fb5-f7c096675149",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-04",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Repair and Reuse Database Intern",
+      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "DLH",
+      "id": "46269850-88b4-4389-9530-03cb698df1dc",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-04",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "AI & Technology Support Intern",
+      "url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Parsons",
+      "id": "8e2cbe53-f1e9-40ac-b13e-5525a58c8eb8",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-04",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Spring 2027"
+      ],
+      "title": "Computer Engineering Intern",
+      "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Draper",
+      "id": "4d5e8fe5-0c60-403c-9925-d819eab7129b",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-04",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Machine Intelligence Intern",
+      "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "University Corporation for Atmospheric Research",
+      "id": "4abe913c-5aad-4235-8bd4-15ae51ff9496",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-04",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Student Intern",
+      "url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Rescale",
+      "id": "0feea282-5624-4bf3-8f10-5263e077bd59",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-04",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Spring 2027"
+      ],
+      "title": "Agentic AI Solutions Intern",
+      "url": "https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3/application?embed=true",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Rescale",
+      "id": "701f1b3d-ae3f-4501-b25e-8f2e1520863c",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-04",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Software Engineer Intern - AI",
+      "url": "https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912/application?embed=true",
+      "zone": "remote"
     },
     {
       "also_remote": false,
@@ -2668,6 +2788,22 @@
     },
     {
       "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "San Diego",
+      "company": "TikTok",
+      "id": "9425b93f-c2dd-40f3-8335-c8ee684f4bf8",
+      "miles": 102,
+      "new": false,
+      "posted": "2026-10-15",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Research Engineer Intern - Video and Edge - Multimedia Lab",
+      "url": "https://lifeattiktok.com/search/7696664743112788277",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
       "category": "Hardware",
       "city": "Costa Mesa",
       "company": "Anduril",
@@ -2702,6 +2838,24 @@
       ],
       "title": "Hardware Development Engineer Intern",
       "url": "https://amazon.jobs/en/jobs/10578090/hardware-development-engineer-intern-summer-2027",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "El Segundo",
+      "company": "RTX",
+      "id": "7ffed1dc-9635-4e2b-87f6-9098f3eab4ac",
+      "miles": 65,
+      "new": false,
+      "posted": "2026-10-14",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Electro-Optics Systems Engineer Intern",
+      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Electro-Optics-Systems-Engineer-Intern--Summer-2027-_01880582",
       "zone": "region"
     },
     {
@@ -3018,24 +3172,6 @@
       ],
       "title": "Data Science Intern - Summer 2027 - Program",
       "url": "https://job-boards.greenhouse.io/datacor/jobs/5242412007",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Remote (US)",
-      "company": "CACI",
-      "id": "5db8bd0a-d6b5-46ef-b430-298959f57fe5",
-      "miles": null,
-      "new": false,
-      "posted": "2026-10-01",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Software Development/Engineer Intern",
-      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_332894-1",
       "zone": "remote"
     },
     {
@@ -3468,6 +3604,24 @@
       ],
       "title": "Software Engineer Intern - Summer 2027",
       "url": "https://caci.wd1.myworkdayjobs.com/external/job/437-DENVER-CO/Cleared-Software-Engineer-Intern---Summer-2027_331999",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "LabCorp",
+      "id": "da9bd09e-497e-4156-97b9-4e15e2f7f027",
+      "miles": null,
+      "new": false,
+      "posted": "2026-09-11",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Financial Analytics & Technology Intern - Financial Analytics Team",
+      "url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Remote_United-States/Intern---Financial-Analytics---Technology_2630761",
       "zone": "remote"
     },
     {
