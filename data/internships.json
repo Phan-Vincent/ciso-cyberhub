@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:39:42Z",
+  "generated_at": "2026-12-07T20:06:44Z",
   "items": [
     {
       "also_remote": false,
@@ -3132,24 +3132,6 @@
     },
     {
       "also_remote": false,
-      "category": "Hardware",
-      "city": "Torrance",
-      "company": "Moog",
-      "id": "2aca0513-4399-42cb-9896-91871273e679",
-      "miles": 63,
-      "new": false,
-      "posted": "2026-10-06",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Electrical Engineer Intern",
-      "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Electrical-Engineering_R-26-19827",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
       "category": "Product",
       "city": "San Diego",
       "company": "Axos Bank",
@@ -3960,24 +3942,6 @@
     },
     {
       "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "Ancestry",
-      "id": "6d124577-37f3-43dc-9f09-4adaf82dbdae",
-      "miles": null,
-      "new": false,
-      "posted": "2026-09-03",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Winter 2026"
-      ],
-      "title": "Applied AI Science Co-op - Embedding models - Personalization",
-      "url": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Applied-AI-Science-Co-op---Embedding-models-and-Personalization_R003442",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
       "category": "Quant",
       "city": "Newport Beach",
       "company": "PIMCO",
@@ -4207,24 +4171,6 @@
       ],
       "title": "Machine Learning Intern",
       "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Machine-Learning-Intern_R-71005",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "El Segundo",
-      "company": "Varda Space",
-      "id": "da5a57a2-4947-4eb5-9195-d53eb6871b1c",
-      "miles": 65,
-      "new": false,
-      "posted": "2026-08-07",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Spring 2027"
-      ],
-      "title": "Flight Software Intern - Spring 2027",
-      "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824815003",
       "zone": "region"
     },
     {
