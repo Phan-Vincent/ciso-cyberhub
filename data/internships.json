@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:28:29Z",
+  "generated_at": "2026-12-07T00:18:58Z",
   "items": [
     {
       "also_remote": false,
@@ -126,6 +126,25 @@
       ],
       "title": "Software Engineer Intern - Applications - Infotainment & Mobile",
       "url": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Irvine",
+      "company": "Skyworks",
+      "id": "4c947273-9fa5-49c6-b1be-7624b5c32182",
+      "miles": 45,
+      "new": true,
+      "posted": "2026-12-01",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027",
+        "Fall 2027"
+      ],
+      "title": "Component Engineering Co-op",
+      "url": "https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1454901000/?ats=successfactors",
       "zone": "near"
     },
     {
@@ -432,6 +451,25 @@
     },
     {
       "also_remote": false,
+      "category": "Hardware",
+      "city": "Irvine",
+      "company": "Skyworks",
+      "id": "a127d9b8-66b4-494c-a83d-e80b5db3316b",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-09-28",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027",
+        "Fall 2027"
+      ],
+      "title": "Power Amplifier Design Co-op",
+      "url": "https://careers.skyworksinc.com/job/Irvine-Power-Amplifier-Design-Co-Op-(June-December-20270-CA-92617/1434623700/?ats=successfactors",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Redlands",
       "company": "Esri",
@@ -482,6 +520,25 @@
       ],
       "title": "Digital IC Design Intern - BS",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2604827",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Irvine",
+      "company": "Skyworks",
+      "id": "86e7e9fc-3fa3-463a-a07b-ea001ffb6f6c",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-09-16",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027",
+        "Fall 2027"
+      ],
+      "title": "BAW Development Co-op",
+      "url": "https://careers.skyworksinc.com/job/Irvine-BAW-Development-WinterSpring-Co-Op-(Jan-June-'27)-CA-92617/1430510400/?ats=successfactors",
       "zone": "near"
     },
     {
@@ -648,6 +705,44 @@
     },
     {
       "also_remote": false,
+      "category": "Hardware",
+      "city": "Irvine",
+      "company": "Skyworks",
+      "id": "e32db610-407f-4227-8414-30ed8774fabd",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-09-03",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Winter 2027",
+        "Spring 2027"
+      ],
+      "title": "RFIC Design Co-op",
+      "url": "https://careers.skyworksinc.com/job/Irvine-RFIC-Design-Co-Op-(WinterSpring-2027)-CA-92617/1426588600/?ats=successfactors",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Irvine",
+      "company": "Skyworks",
+      "id": "f4e0e12d-a5fe-47cd-807d-a88422f4a9f7",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-08-27",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Winter 2027",
+        "Spring 2027"
+      ],
+      "title": "Power Amplifier IC Design Co-op",
+      "url": "https://careers.skyworksinc.com/job/Irvine-Power-Amplifier-IC-Design-Co-Op-(WinterSpring-2027)-CA-92617/1423918700/?ats=successfactors",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Redlands",
       "company": "Esri",
@@ -716,6 +811,25 @@
       ],
       "title": "Research Intern - PhD",
       "url": "https://www.google.com/about/careers/applications/jobs/results/86701057991680710",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Irvine",
+      "company": "Skyworks",
+      "id": "3c3ac0a5-ac41-403f-9ed3-18a908145939",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-08-13",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Winter 2027",
+        "Spring 2027"
+      ],
+      "title": "Bulk and Surface Acoustic Filter Design Co-op",
+      "url": "https://careers.skyworksinc.com/job/Irvine-BAWSAW-Filter-Design-Co-Op-(WinterSpring-2027)-CA-92617/1419333200/?ats=successfactors",
       "zone": "near"
     },
     {
@@ -977,24 +1091,6 @@
       "terms": [],
       "title": "AI & Technology Support Intern",
       "url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Remote (US)",
-      "company": "Parsons",
-      "id": "8e2cbe53-f1e9-40ac-b13e-5525a58c8eb8",
-      "miles": null,
-      "new": true,
-      "posted": "2026-12-04",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Spring 2027"
-      ],
-      "title": "Computer Engineering Intern",
-      "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303",
       "zone": "remote"
     },
     {
@@ -2373,6 +2469,25 @@
     },
     {
       "also_remote": false,
+      "category": "Hardware",
+      "city": "Thousand Oaks",
+      "company": "Skyworks",
+      "id": "44b874ba-b5fb-4334-8a6f-5189e00cbb42",
+      "miles": 87,
+      "new": false,
+      "posted": "2026-10-28",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Winter 2027",
+        "Spring 2027"
+      ],
+      "title": "RFIC Design Co-op",
+      "url": "https://careers.skyworksinc.com/job/Newbury-Park-RFIC-Design-WinterSpring-Co-Op-(Jan-June-'27)-CA-91320/1444696000/?ats=successfactors",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
       "category": "Software",
       "city": "Remote (US)",
       "company": "Subtotal",
@@ -3303,6 +3418,24 @@
     },
     {
       "also_remote": false,
+      "category": "Hardware",
+      "city": "Thousand Oaks",
+      "company": "Skyworks",
+      "id": "8ae595aa-d7a3-4b4e-9bd5-0b1ad3027899",
+      "miles": 87,
+      "new": false,
+      "posted": "2026-09-28",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Characterization Engineer Co-op",
+      "url": "https://careers.skyworksinc.com/job/Newbury-Park-Characterization-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-91320/1434277600/?ats=successfactors",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
       "category": "Software",
       "city": "Newport Beach",
       "company": "Pacific Life",
@@ -3895,60 +4028,6 @@
       ],
       "title": "Quantitative Research Analyst Intern - Portfolio Management",
       "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/XMLNAME-2027-PhD-Summer-Intern---Portfolio-Management--Quantitative-Research-Analyst_R106749",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Santa Monica",
-      "company": "TWG Global",
-      "id": "41911f17-07a7-48d7-851e-c45ea9dc2e89",
-      "miles": 68,
-      "new": false,
-      "posted": "2026-09-01",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Data Science Intern - MAQR",
-      "url": "https://apply.workable.com/twgai/j/AC536E5EE2/apply",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Santa Monica",
-      "company": "TWG Global",
-      "id": "1e0ac563-c8ac-4d94-a5c6-f43115f22027",
-      "miles": 68,
-      "new": false,
-      "posted": "2026-09-01",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "AI Engineer Intern - Summer 2027",
-      "url": "https://apply.workable.com/twgai/j/772CD136FF/apply",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Santa Monica",
-      "company": "TWG Global",
-      "id": "249dfb65-9e20-4363-a0e2-63f60ee6ee41",
-      "miles": 68,
-      "new": false,
-      "posted": "2026-09-01",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Data Science Intern - SOLT",
-      "url": "https://apply.workable.com/twgai/j/263B34D737/apply",
       "zone": "region"
     },
     {
