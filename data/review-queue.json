@@ -1375,15 +1375,90 @@
       "retrieved_at": "2026-11-30T19:39:51Z",
       "source": "https://api.github.com/search/repositories",
       "status": "pending-review"
-    }
-  ],
-  "errors": [
+    },
     {
-      "error": "Redirect requires source configuration review",
-      "id": "chainsaw"
+      "last_verified": null,
+      "name": "c12s/apollo",
+      "repository": "https://github.com/c12s/apollo",
+      "retrieved_at": "2026-12-07T20:06:52Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "tinylabscom/mvm",
+      "repository": "https://github.com/tinylabscom/mvm",
+      "retrieved_at": "2026-12-07T20:06:52Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "ramit-mitra/blocklist-ipsets",
+      "repository": "https://github.com/ramit-mitra/blocklist-ipsets",
+      "retrieved_at": "2026-12-07T20:06:52Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "ezekiellabs/opseclint",
+      "repository": "https://github.com/ezekiellabs/opseclint",
+      "retrieved_at": "2026-12-07T20:06:52Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "sga95/tv-remote",
+      "repository": "https://github.com/sga95/tv-remote",
+      "retrieved_at": "2026-12-07T20:06:52Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "cicada-369/SkillTriage",
+      "repository": "https://github.com/cicada-369/SkillTriage",
+      "retrieved_at": "2026-12-07T20:06:52Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "Teycir/mcphub-desktop-cve",
+      "repository": "https://github.com/Teycir/mcphub-desktop-cve",
+      "retrieved_at": "2026-12-07T20:06:52Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "Insipid5/looselips",
+      "repository": "https://github.com/Insipid5/looselips",
+      "retrieved_at": "2026-12-07T20:06:52Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "hl2guide/combined-adblock-lists",
+      "repository": "https://github.com/hl2guide/combined-adblock-lists",
+      "retrieved_at": "2026-12-07T20:06:52Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
+    },
+    {
+      "last_verified": null,
+      "name": "theopenlane/core",
+      "repository": "https://github.com/theopenlane/core",
+      "retrieved_at": "2026-12-07T20:06:52Z",
+      "source": "https://api.github.com/search/repositories",
+      "status": "pending-review"
     }
   ],
-  "last_attempt": "2026-11-30T19:39:51Z",
+  "errors": [],
+  "last_attempt": "2026-12-07T20:06:52Z",
   "updates": [
     {
       "changes": {
@@ -1444,15 +1519,15 @@
         "archived": false,
         "license_signal": "Apache-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-23T14:04:36Z",
-        "release": "3.4.6",
+        "pushed_at": "2026-12-02T16:47:27Z",
+        "release": "3.4.14",
         "renamed": false,
         "repository": "https://github.com/bridgecrewio/checkov",
-        "stars_signal": 9168
+        "stars_signal": 9206
       },
       "id": "checkov",
       "last_verified": null,
-      "retrieved_at": "2026-11-23T18:41:11Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/bridgecrewio/checkov",
       "status": "pending-review"
@@ -1534,15 +1609,15 @@
         "archived": false,
         "license_signal": "Apache-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-23T06:46:58Z",
+        "pushed_at": "2026-12-07T06:48:08Z",
         "release": "0.45.2",
         "renamed": false,
         "repository": "https://github.com/falcosecurity/falco",
-        "stars_signal": 9603
+        "stars_signal": 9669
       },
       "id": "falco",
       "last_verified": null,
-      "retrieved_at": "2026-11-23T18:41:11Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/falcosecurity/falco",
       "status": "pending-review"
@@ -1570,15 +1645,15 @@
         "archived": false,
         "license_signal": "Apache-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-10T11:31:34Z",
+        "pushed_at": "2026-12-07T16:51:14Z",
         "release": "Ghidra_12.2_build",
         "renamed": false,
         "repository": "https://github.com/NationalSecurityAgency/ghidra",
-        "stars_signal": 100295
+        "stars_signal": 102412
       },
       "id": "ghidra",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/NationalSecurityAgency/ghidra",
       "status": "pending-review"
@@ -1588,15 +1663,15 @@
         "archived": false,
         "license_signal": "MIT",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-10-28T04:14:29Z",
+        "pushed_at": "2026-11-25T04:13:57Z",
         "release": "v8.30.1",
         "renamed": false,
         "repository": "https://github.com/gitleaks/gitleaks",
-        "stars_signal": 31089
+        "stars_signal": 31631
       },
       "id": "gitleaks",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/gitleaks/gitleaks",
       "status": "pending-review"
@@ -1606,15 +1681,15 @@
         "archived": false,
         "license_signal": "Apache-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-14T10:50:37Z",
-        "release": "v0.121.3",
+        "pushed_at": "2026-12-07T18:18:09Z",
+        "release": "v0.122.1",
         "renamed": false,
         "repository": "https://github.com/anchore/grype",
-        "stars_signal": 13269
+        "stars_signal": 13425
       },
       "id": "grype",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/anchore/grype",
       "status": "pending-review"
@@ -1678,15 +1753,15 @@
         "archived": false,
         "license_signal": "Apache-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-23T17:41:40Z",
+        "pushed_at": "2026-12-07T17:19:58Z",
         "release": "v4.0.21",
         "renamed": false,
         "repository": "https://github.com/kubescape/kubescape",
-        "stars_signal": 11974
+        "stars_signal": 12037
       },
       "id": "kubescape",
       "last_verified": null,
-      "retrieved_at": "2026-11-23T18:41:11Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/kubescape/kubescape",
       "status": "pending-review"
@@ -1696,15 +1771,15 @@
         "archived": false,
         "license_signal": "GPL-3.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-09-16T21:41:02Z",
+        "pushed_at": "2026-11-20T23:35:47Z",
         "release": "3.1.7",
         "renamed": false,
         "repository": "https://github.com/CISOfy/lynis",
-        "stars_signal": 16697
+        "stars_signal": 16893
       },
       "id": "lynis",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/CISOfy/lynis",
       "status": "pending-review"
@@ -1732,15 +1807,15 @@
         "archived": false,
         "license_signal": "MIT",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-23T11:00:13Z",
+        "pushed_at": "2026-12-05T11:46:39Z",
         "release": "v12.3.1",
         "renamed": false,
         "repository": "https://github.com/mitmproxy/mitmproxy",
-        "stars_signal": 47154
+        "stars_signal": 47379
       },
       "id": "mitmproxy",
       "last_verified": null,
-      "retrieved_at": "2026-11-23T18:41:11Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/mitmproxy/mitmproxy",
       "status": "pending-review"
@@ -1750,15 +1825,15 @@
         "archived": false,
         "license_signal": "NOASSERTION",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-12T03:00:05Z",
+        "pushed_at": "2026-12-06T16:00:07Z",
         "release": null,
         "renamed": false,
         "repository": "https://github.com/nmap/nmap",
-        "stars_signal": 14004
+        "stars_signal": 14208
       },
       "id": "nmap",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/nmap/nmap",
       "status": "pending-review"
@@ -1804,15 +1879,15 @@
         "archived": false,
         "license_signal": "Apache-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-23T13:43:10Z",
+        "pushed_at": "2026-12-04T08:24:24Z",
         "release": "v5.7.0",
         "renamed": false,
         "repository": "https://github.com/ossf/scorecard",
-        "stars_signal": 5863
+        "stars_signal": 5905
       },
       "id": "openssf-scorecard",
       "last_verified": null,
-      "retrieved_at": "2026-11-23T18:41:11Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/ossf/scorecard",
       "status": "pending-review"
@@ -1822,15 +1897,15 @@
         "archived": false,
         "license_signal": "Apache-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-23T17:29:24Z",
-        "release": "openssl-4.1.0",
+        "pushed_at": "2026-12-07T17:01:26Z",
+        "release": "openssl-4.1.1",
         "renamed": false,
         "repository": "https://github.com/openssl/openssl",
-        "stars_signal": 31517
+        "stars_signal": 31657
       },
       "id": "openssl",
       "last_verified": null,
-      "retrieved_at": "2026-11-23T18:41:11Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/openssl/openssl",
       "status": "pending-review"
@@ -1858,15 +1933,15 @@
         "archived": false,
         "license_signal": "NOASSERTION",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-12T21:17:43Z",
+        "pushed_at": "2026-12-03T07:04:38Z",
         "release": "5.24.1",
         "renamed": false,
         "repository": "https://github.com/osquery/osquery",
-        "stars_signal": 23773
+        "stars_signal": 23840
       },
       "id": "osquery",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/osquery/osquery",
       "status": "pending-review"
@@ -2020,15 +2095,15 @@
         "archived": false,
         "license_signal": "NOASSERTION",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-15T01:38:10Z",
+        "pushed_at": "2026-12-07T02:56:35Z",
         "release": "r2026-07-01",
         "renamed": false,
         "repository": "https://github.com/SigmaHQ/sigma",
-        "stars_signal": 11516
+        "stars_signal": 11666
       },
       "id": "sigma",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/SigmaHQ/sigma",
       "status": "pending-review"
@@ -2092,15 +2167,15 @@
         "archived": false,
         "license_signal": "Apache-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-16T15:24:40Z",
-        "release": "v1.57.1",
+        "pushed_at": "2026-12-04T13:44:16Z",
+        "release": "v1.57.2",
         "renamed": false,
         "repository": "https://github.com/anchore/syft",
-        "stars_signal": 9903
+        "stars_signal": 10035
       },
       "id": "syft",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/anchore/syft",
       "status": "pending-review"
@@ -2110,15 +2185,15 @@
         "archived": false,
         "license_signal": "Apache-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-23T17:57:22Z",
+        "pushed_at": "2026-12-07T16:38:42Z",
         "release": "v1.8.0",
         "renamed": false,
         "repository": "https://github.com/cilium/tetragon",
-        "stars_signal": 5203
+        "stars_signal": 5267
       },
       "id": "tetragon",
       "last_verified": null,
-      "retrieved_at": "2026-11-23T18:41:11Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/cilium/tetragon",
       "status": "pending-review"
@@ -2128,15 +2203,15 @@
         "archived": false,
         "license_signal": "Apache-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-01T12:37:14Z",
+        "pushed_at": "2026-12-01T13:03:59Z",
         "release": "v0.24.1",
         "renamed": false,
         "repository": "https://github.com/aquasecurity/tracee",
-        "stars_signal": 4681
+        "stars_signal": 4701
       },
       "id": "tracee",
       "last_verified": null,
-      "retrieved_at": "2026-11-23T18:41:11Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/aquasecurity/tracee",
       "status": "pending-review"
@@ -2146,15 +2221,15 @@
         "archived": false,
         "license_signal": "Apache-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-16T13:10:48Z",
-        "release": "v0.76.2",
+        "pushed_at": "2026-12-07T13:36:06Z",
+        "release": "v0.77.0",
         "renamed": false,
         "repository": "https://github.com/aquasecurity/trivy",
-        "stars_signal": 39408
+        "stars_signal": 40081
       },
       "id": "trivy",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/aquasecurity/trivy",
       "status": "pending-review"
@@ -2200,15 +2275,15 @@
         "archived": false,
         "license_signal": "NOASSERTION",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-10-12T09:18:06Z",
+        "pushed_at": "2026-12-07T12:42:38Z",
         "release": "v2.28.2",
         "renamed": false,
         "repository": "https://github.com/volatilityfoundation/volatility3",
-        "stars_signal": 4604
+        "stars_signal": 4659
       },
       "id": "volatility-3",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/volatilityfoundation/volatility3",
       "status": "pending-review"
@@ -2254,15 +2329,15 @@
         "archived": false,
         "license_signal": "BSD-3-Clause",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-10-27T11:53:52Z",
+        "pushed_at": "2026-12-05T19:00:35Z",
         "release": "v4.6.0",
         "renamed": false,
         "repository": "https://github.com/VirusTotal/yara",
-        "stars_signal": 10043
+        "stars_signal": 10097
       },
       "id": "yara",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/VirusTotal/yara",
       "status": "pending-review"
@@ -2272,15 +2347,15 @@
         "archived": false,
         "license_signal": "Apache-2.0",
         "maintenance_signal": "activity-observed",
-        "pushed_at": "2026-11-13T17:26:17Z",
-        "release": "v2.17.0",
+        "pushed_at": "2026-12-07T10:00:35Z",
+        "release": "v2.17.1",
         "renamed": false,
         "repository": "https://github.com/zaproxy/zaproxy",
-        "stars_signal": 16208
+        "stars_signal": 16393
       },
       "id": "zap",
       "last_verified": null,
-      "retrieved_at": "2026-11-16T16:20:04Z",
+      "retrieved_at": "2026-12-07T20:06:52Z",
       "review_notes": "API license detection and activity are signals, not a license audit or security endorsement.",
       "source": "https://api.github.com/repos/zaproxy/zaproxy",
       "status": "pending-review"

@@ -28,7 +28,7 @@
     "requested_at": "2026-12-02T05:02:59Z",
     "status": "pending-human-verification"
   },
-  "link_offset": 56,
+  "link_offset": 76,
   "links": {
     "https://github.com/Azure/PyRIT": {
       "checked_at": "2026-11-16T16:20:21Z",
@@ -311,102 +311,102 @@
       "status": "reachable"
     },
     "https://github.com/keepassxreboot/keepassxc": {
-      "checked_at": "2026-10-26T13:28:59Z",
+      "checked_at": "2026-12-07T20:07:05Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/keepassxreboot/keepassxc#readme": {
-      "checked_at": "2026-10-26T13:28:59Z",
+      "checked_at": "2026-12-07T20:07:05Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/kevoreilly/CAPEv2": {
-      "checked_at": "2026-10-26T13:29:00Z",
+      "checked_at": "2026-12-07T20:07:05Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/kevoreilly/CAPEv2#readme": {
-      "checked_at": "2026-10-26T13:29:00Z",
+      "checked_at": "2026-12-07T20:07:05Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/kubescape/kubescape": {
-      "checked_at": "2026-11-02T16:29:45Z",
+      "checked_at": "2026-12-07T20:07:06Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/kubescape/kubescape#readme": {
-      "checked_at": "2026-11-02T16:29:45Z",
+      "checked_at": "2026-12-07T20:07:06Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/mitmproxy/mitmproxy": {
-      "checked_at": "2026-11-02T16:29:46Z",
+      "checked_at": "2026-12-07T20:07:06Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/mitmproxy/mitmproxy#readme": {
-      "checked_at": "2026-11-02T16:29:46Z",
+      "checked_at": "2026-12-07T20:07:06Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/nmap/nmap": {
-      "checked_at": "2026-11-02T16:29:47Z",
+      "checked_at": "2026-12-07T20:07:07Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/nmap/nmap#readme": {
-      "checked_at": "2026-11-02T16:29:47Z",
+      "checked_at": "2026-12-07T20:07:07Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/openssl/openssl": {
-      "checked_at": "2026-11-02T16:29:48Z",
+      "checked_at": "2026-12-07T20:07:07Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/openssl/openssl#readme": {
-      "checked_at": "2026-11-02T16:29:48Z",
+      "checked_at": "2026-12-07T20:07:07Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/osquery/osquery": {
-      "checked_at": "2026-11-02T16:29:48Z",
+      "checked_at": "2026-12-07T20:07:08Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/osquery/osquery#readme": {
-      "checked_at": "2026-11-02T16:29:49Z",
+      "checked_at": "2026-12-07T20:07:08Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/ossf/scorecard": {
-      "checked_at": "2026-11-02T16:29:49Z",
+      "checked_at": "2026-12-07T20:07:08Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/ossf/scorecard#readme": {
-      "checked_at": "2026-11-02T16:29:50Z",
+      "checked_at": "2026-12-07T20:07:08Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/pi-hole/pi-hole": {
-      "checked_at": "2026-11-02T16:29:50Z",
+      "checked_at": "2026-12-07T20:07:09Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/pi-hole/pi-hole#readme": {
-      "checked_at": "2026-11-02T16:29:51Z",
+      "checked_at": "2026-12-07T20:07:09Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/projectdiscovery/nuclei": {
-      "checked_at": "2026-11-02T16:29:51Z",
+      "checked_at": "2026-12-07T20:07:09Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/projectdiscovery/nuclei#readme": {
-      "checked_at": "2026-11-02T16:29:51Z",
+      "checked_at": "2026-12-07T20:07:09Z",
       "error": null,
       "status": "reachable"
     },
