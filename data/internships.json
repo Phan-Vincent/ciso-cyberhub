@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:10:29Z",
+  "generated_at": "2026-12-06T10:28:29Z",
   "items": [
     {
       "also_remote": false,
@@ -716,6 +716,25 @@
       ],
       "title": "Research Intern - PhD",
       "url": "https://www.google.com/about/careers/applications/jobs/results/86701057991680710",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Irvine",
+      "company": "Skyworks",
+      "id": "1fb418ad-a3f5-46e2-a656-bc2a9fa86cbc",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-08-12",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Winter 2027",
+        "Spring 2027"
+      ],
+      "title": "Semiconductor Module Design Co-op",
+      "url": "https://careers.skyworksinc.com/job/Irvine-Semiconductor-Module-Design-Co-Op-(WinterSpring-2027)-CA-92617/1418787500/?ats=successfactors",
       "zone": "near"
     },
     {
@@ -2805,22 +2824,6 @@
     {
       "also_remote": false,
       "category": "Hardware",
-      "city": "Aliso Viejo",
-      "company": "Indie",
-      "id": "07aad510-60aa-4f59-a810-1efbb9d74d6f",
-      "miles": 48,
-      "new": false,
-      "posted": "2026-10-14",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Applications Software Developer Intern",
-      "url": "https://www.indie.inc/careers/internships/current-openings/?gh_jid=5265696007",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
       "city": "Costa Mesa",
       "company": "Anduril",
       "id": "7bb707f9-e94b-4f2d-8921-ee6d523213bc",
@@ -3602,24 +3605,6 @@
       ],
       "title": "Software Engineer Intern - Summer 2027",
       "url": "https://caci.wd1.myworkdayjobs.com/external/job/437-DENVER-CO/Cleared-Software-Engineer-Intern---Summer-2027_331999",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "LabCorp",
-      "id": "da9bd09e-497e-4156-97b9-4e15e2f7f027",
-      "miles": null,
-      "new": false,
-      "posted": "2026-09-11",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Financial Analytics & Technology Intern - Financial Analytics Team",
-      "url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Remote_United-States/Intern---Financial-Analytics---Technology_2630761",
       "zone": "remote"
     },
     {
@@ -4412,22 +4397,6 @@
       ],
       "title": "Speech Intern 4",
       "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Speech-Intern-4_JR107037",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "Anthropic",
-      "id": "0d633297-0371-40a5-bcfe-d66992c2ba79",
-      "miles": null,
-      "new": false,
-      "posted": "2026-04-10",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Anthropic Fellows Program - ML Systems & Performance",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
       "zone": "remote"
     }
   ],
