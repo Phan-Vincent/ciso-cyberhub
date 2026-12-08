@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:06:44Z",
+  "generated_at": "2026-12-08T06:07:53Z",
   "items": [
     {
       "also_remote": false,
@@ -35,6 +35,38 @@
       ],
       "title": "IT Data Analyst Intern",
       "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Brea-California-United-States/IT-Data-Analyst-Intern_R1316675",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Brea",
+      "company": "RAVE Aerospace",
+      "id": "c751ffe5-8fde-4dba-b733-68eb474d0e66",
+      "miles": 38,
+      "new": true,
+      "posted": "2026-12-07",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Engineering Analytics Intern",
+      "url": "https://apply.workable.com/raveaerospace/j/181611F66A/apply",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Brea",
+      "company": "RAVE Aerospace",
+      "id": "c1f7b36b-b147-403c-8dd8-ca6a1c1c8bce",
+      "miles": 38,
+      "new": true,
+      "posted": "2026-12-07",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Software Engineering Intern",
+      "url": "https://apply.workable.com/raveaerospace/j/0BCE5B00A6/apply",
       "zone": "near"
     },
     {
@@ -1047,6 +1079,128 @@
     },
     {
       "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Simi Valley",
+      "company": "AeroVironment",
+      "id": "9f47ac21-7301-4f33-b645-32737d2de694",
+      "miles": 84,
+      "new": true,
+      "posted": "2026-12-07",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Data Analytics and Generative AI Intern",
+      "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "San Diego",
+      "company": "ASML",
+      "id": "211b58dc-9583-41b0-b9d1-8c227427969e",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-07",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Data Engineer Co-op Intern",
+      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Milliman",
+      "id": "41594944-0d03-4204-81e9-049d182d2825",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-07",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Spring 2027"
+      ],
+      "title": "AI Product Engineer Intern - CMH Health",
+      "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=dc55a112-5c5a-45ca-aad6-945833ab4143",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "University of Phoenix",
+      "id": "ba74c644-11a0-4ad4-8c21-43724acf6fdc",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-07",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Application Engineer Intern",
+      "url": "https://uop.avature.net/careers/JobDetail/26100",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Pinterest",
+      "id": "008acc1e-c173-43c1-aadf-6d555d905d25",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-07",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Engineer Intern",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Underwriters Laboratories",
+      "id": "4086daaa-9c7d-431c-99b0-11b9e21952b8",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-07",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Data Science Intern",
+      "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Bristol Myers Squibb",
+      "id": "48c39a8a-3a9a-4a08-9c82-c537bfd50f7d",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-07",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Agentic AI & Enterprise Workflow Automation Intern",
+      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
       "category": "Hardware",
       "city": "Torrance",
       "company": "CHIRP Robotics",
@@ -1277,7 +1431,7 @@
       "company": "Philips",
       "id": "883f3578-6388-45b6-86ec-f8d88f86337b",
       "miles": 102,
-      "new": true,
+      "new": false,
       "posted": "2026-11-30",
       "security": false,
       "sponsorship": "Other",
@@ -1295,7 +1449,7 @@
       "company": "ASML",
       "id": "a0e15362-1362-49ad-8197-c9b8bb9060bd",
       "miles": 102,
-      "new": true,
+      "new": false,
       "posted": "2026-11-30",
       "security": false,
       "sponsorship": "Other",
@@ -1313,7 +1467,7 @@
       "company": "CareSource",
       "id": "8048e503-59e2-4c77-8cc6-ed34bd08e038",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-11-30",
       "security": false,
       "sponsorship": "Other",
@@ -1331,7 +1485,7 @@
       "company": "Jonas Software",
       "id": "db8fd6dd-e6c4-4c68-9a74-6e9a8d97dbf3",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-11-30",
       "security": false,
       "sponsorship": "Other",
@@ -2452,24 +2606,6 @@
     {
       "also_remote": false,
       "category": "Hardware",
-      "city": "El Segundo",
-      "company": "RTX",
-      "id": "3f3c57d3-3d85-4024-9f7f-43350270aabf",
-      "miles": 65,
-      "new": false,
-      "posted": "2026-10-28",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Electrical Engineer Intern",
-      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Electrical-Engineering-Intern--Summer-2027-_01883292",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
       "city": "Thousand Oaks",
       "company": "Skyworks",
       "id": "44b874ba-b5fb-4334-8a6f-5189e00cbb42",
@@ -3163,24 +3299,6 @@
       "title": "Research Intern - Efficient Deep Learning",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Efficient-Deep-Learning---2027_JR2025478",
       "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "Torrance",
-      "company": "Arc",
-      "id": "3547945d-8818-43f2-878c-5ba1e5fc23e5",
-      "miles": 63,
-      "new": false,
-      "posted": "2026-10-02",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Electrical Hardware Engineering Intern",
-      "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5442853008",
-      "zone": "region"
     },
     {
       "also_remote": false,
