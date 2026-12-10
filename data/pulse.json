@@ -407,7 +407,16 @@
       "hn_security": 39,
       "hn_total": 303,
       "kev_30d": 46
+    },
+    {
+      "cves_7d": 7362,
+      "date": "2026-12-10",
+      "hn_llm": 35,
+      "hn_month": "December 2026",
+      "hn_security": 41,
+      "hn_total": 329,
+      "kev_30d": 48
     }
   ],
-  "updated": "2026-12-08T06:07:47Z"
+  "updated": "2026-12-10T07:40:18Z"
 }
