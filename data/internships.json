@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:40:24Z",
+  "generated_at": "2026-12-11T03:34:03Z",
   "items": [
     {
       "also_remote": false,
@@ -110,7 +110,7 @@
       "company": "Rivian and Volkswagen Group Technologies",
       "id": "aae4a505-73ce-45bf-9d8a-59cad4c243e2",
       "miles": 45,
-      "new": true,
+      "new": false,
       "posted": "2026-12-03",
       "security": false,
       "sponsorship": "Other",
@@ -124,30 +124,12 @@
     },
     {
       "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Irvine",
-      "company": "Reyes Coca-Cola",
-      "id": "58aee413-587f-4b1c-88ae-43b018862c34",
-      "miles": 45,
-      "new": true,
-      "posted": "2026-12-03",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Data Science Intern",
-      "url": "https://jobportal.reyescocacola.com/jobs/42963?icims=1&lang=en-us",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
       "category": "Software",
       "city": "Irvine",
       "company": "Hyundai Motor Company",
       "id": "04e3e709-6116-4827-8ce4-ca1cdfcfa6cf",
       "miles": 45,
-      "new": true,
+      "new": false,
       "posted": "2026-12-02",
       "security": false,
       "sponsorship": "Other",
@@ -1111,6 +1093,128 @@
     },
     {
       "also_remote": false,
+      "category": "Hardware",
+      "city": "San Diego",
+      "company": "Amazon",
+      "id": "156b2739-5807-4f8c-be43-b95be96682f3",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-11",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "ASIC Engineer Intern",
+      "url": "https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "BioMarin",
+      "id": "f6922c6c-c6de-4955-8617-ed66b1eea2a6",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-11",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Data Management Science Intern",
+      "url": "https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Burbank",
+      "company": "Sphere Entertainment Co.",
+      "id": "cebbe8f9-49eb-4bc9-a771-c746c20810b6",
+      "miles": 56,
+      "new": true,
+      "posted": "2026-12-10",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Technology Operations Graduate Student Associate Intern",
+      "url": "https://www.sphereentertainmentco.com/job/5321548007?gh_jid=5321548007",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Santa Monica",
+      "company": "AstraZeneca",
+      "id": "065bb25d-f338-46ad-9d44-6e3d5652789d",
+      "miles": 68,
+      "new": true,
+      "posted": "2026-12-10",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Process Development AI & Data Science Engineer Intern",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Ascension",
+      "id": "b6a9b27c-f6d7-4cdb-9dae-ab3489c40d15",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-10",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Data Science Intern",
+      "url": "https://jobs.ascension.org/us/en/job/38800",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Product",
+      "city": "Remote (US)",
+      "company": "Cigna Group",
+      "id": "2191c3d5-f7e1-4226-8671-f5eee3a33ea5",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-10",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Managed Care Pharmacy Resident - Product Strategy & Development",
+      "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Managed-Care-Resident---Evernorth---Remote-Hybrid--Product-Strategy---Development-_26015016",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Ancestry",
+      "id": "b57e9c82-acde-41c9-9e7a-f193f8fc4b9f",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-10",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Spring 2027"
+      ],
+      "title": "Applied AI Science Co-op - Agentic Personalization",
+      "url": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Carlsbad",
       "company": "Callaway Golf",
@@ -1147,22 +1251,6 @@
     },
     {
       "also_remote": false,
-      "category": "Software",
-      "city": "Remote (US)",
-      "company": "Ascension",
-      "id": "28655a91-0db5-42b5-8be7-06e5f1b189cd",
-      "miles": null,
-      "new": true,
-      "posted": "2026-12-09",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Technology Analyst Intern",
-      "url": "https://jobs.ascension.org/us/en/job/33927",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Remote (US)",
       "company": "Bayesian Health",
@@ -1194,22 +1282,6 @@
       "title": "Product Manager Intern - Accounting Majors",
       "url": "https://www.businessolver.com/careers/openings/?gh_jid=8360510",
       "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Pasadena",
-      "company": "Kaiser Permanente",
-      "id": "9f8533ea-a90f-4929-bc54-7d582bff67f0",
-      "miles": 47,
-      "new": true,
-      "posted": "2026-12-08",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Master's Level Student Temp Intern",
-      "url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1464822",
-      "zone": "region"
     },
     {
       "also_remote": false,
@@ -1299,24 +1371,6 @@
       "title": "Data Engineer Co-op Intern",
       "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239",
       "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Remote (US)",
-      "company": "Milliman",
-      "id": "41594944-0d03-4204-81e9-049d182d2825",
-      "miles": null,
-      "new": true,
-      "posted": "2026-12-07",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Spring 2027"
-      ],
-      "title": "AI Product Engineer Intern - CMH Health",
-      "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=dc55a112-5c5a-45ca-aad6-945833ab4143",
-      "zone": "remote"
     },
     {
       "also_remote": false,
@@ -1463,7 +1517,7 @@
       "company": "Environmental Defense Fund",
       "id": "aa04f716-ba64-4c51-98d2-011762d2b46a",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-03",
       "security": false,
       "sponsorship": "Other",
@@ -1481,7 +1535,7 @@
       "company": "RTX",
       "id": "2472978d-ee5c-4534-8ed1-1c8ec9bbeaf7",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-03",
       "security": false,
       "sponsorship": "Other",
@@ -1562,21 +1616,21 @@
     },
     {
       "also_remote": false,
-      "category": "Hardware",
-      "city": "El Segundo",
-      "company": "RTX",
-      "id": "28a7f343-7c92-46e5-8622-cd33e436bc49",
-      "miles": 65,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "OpenSesame",
+      "id": "638e7655-ff1d-4621-b535-8296d99b0482",
+      "miles": null,
       "new": false,
-      "posted": "2026-11-30",
+      "posted": "2026-12-01",
       "security": false,
       "sponsorship": "Other",
       "terms": [
         "Summer 2027"
       ],
-      "title": "Software Engineer Intern",
-      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineering-Intern--Summer-2027-_01890927",
-      "zone": "region"
+      "title": "AI Intern",
+      "url": "https://boards.greenhouse.io/opensesame/jobs/8435502",
+      "zone": "remote"
     },
     {
       "also_remote": false,
@@ -1988,6 +2042,22 @@
       "terms": [],
       "title": "Software Systems Engineer and Acquisition Intern",
       "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "El Segundo",
+      "company": "The Aerospace Corporation",
+      "id": "0f7722a0-3929-40ca-971d-682b38935a87",
+      "miles": 65,
+      "new": false,
+      "posted": "2026-11-20",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Electronic Components Lab Intern",
+      "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Electronic-Components-Grad-Intern_R017284",
       "zone": "region"
     },
     {
@@ -2445,22 +2515,6 @@
       ],
       "title": "Applied AI Intern",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650662",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "Tonic",
-      "id": "2f889d44-57d3-4ede-906e-ecf56eef67eb",
-      "miles": null,
-      "new": false,
-      "posted": "2026-11-09",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Forward Deployed Engineer Co-op - Data De-Identification",
-      "url": "https://jobs.ashbyhq.com/tonicai/e632d472-fbd2-475a-9878-536c0eacb5e9/application?embed=true",
       "zone": "remote"
     },
     {
@@ -3189,6 +3243,22 @@
       "terms": [],
       "title": "Research Engineer Intern - Video and Edge - Multimedia Lab",
       "url": "https://lifeattiktok.com/search/7696664743112788277",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Aliso Viejo",
+      "company": "Indie",
+      "id": "e925d6fc-4054-4d56-bd4b-a35f60724d50",
+      "miles": 48,
+      "new": false,
+      "posted": "2026-10-14",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Design Verification Engineer Intern",
+      "url": "https://www.indie.inc/careers/internships/current-openings/?gh_jid=5265698007",
       "zone": "region"
     },
     {
@@ -4503,6 +4573,24 @@
     },
     {
       "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Centific",
+      "id": "96ffbc65-720f-4b45-965f-6ddc2b4a4207",
+      "miles": null,
+      "new": false,
+      "posted": "2026-06-27",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2026"
+      ],
+      "title": "Technical Intern",
+      "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Speech-Intern-4_JR107037",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
       "category": "Software Engineering",
       "city": "Remote (US)",
       "company": "VetsEZ",
@@ -4624,24 +4712,6 @@
       ],
       "title": "Generative AI/Agentic AI/Research Intern",
       "url": "https://careers-cotiviti.icims.com/jobs/18929/job?mobile=true&needsRedirect=false",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "Centific",
-      "id": "96ffbc65-720f-4b45-965f-6ddc2b4a4207",
-      "miles": null,
-      "new": false,
-      "posted": "2026-04-14",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2026"
-      ],
-      "title": "Speech Intern 4",
-      "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Speech-Intern-4_JR107037",
       "zone": "remote"
     }
   ],
