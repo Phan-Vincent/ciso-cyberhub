@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:34:03Z",
+  "generated_at": "2026-12-12T03:26:06Z",
   "items": [
     {
       "also_remote": false,
@@ -991,6 +991,24 @@
     },
     {
       "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Motorola Solutions",
+      "id": "606ffa6b-cd23-4a70-a88e-dfee1837832f",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-11",
+      "security": true,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Engineer Cybersecurity Services Intern",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "El Segundo",
       "company": "The Aerospace Corporation",
@@ -1094,6 +1112,60 @@
     {
       "also_remote": false,
       "category": "Hardware",
+      "city": "Long Beach",
+      "company": "Rocket Lab Corporation",
+      "id": "2c0e41af-87a6-4670-b8f2-94d2ebd6c83d",
+      "miles": 57,
+      "new": true,
+      "posted": "2026-12-11",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Flight Software Intern",
+      "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "El Segundo",
+      "company": "Space Kinetic",
+      "id": "e550e976-c92e-4cbf-a2e2-06a586bc7342",
+      "miles": 65,
+      "new": true,
+      "posted": "2026-12-11",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Engineering Development Program Intern - 3 Months - Path to Hire",
+      "url": "https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "El Segundo",
+      "company": "Space Kinetic",
+      "id": "68b8f971-b92c-4a79-a3ce-fc940dd18365",
+      "miles": 65,
+      "new": true,
+      "posted": "2026-12-11",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Engineer Intern - Firmware - Engineering Development Program",
+      "url": "https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
       "city": "San Diego",
       "company": "Amazon",
       "id": "156b2739-5807-4f8c-be43-b95be96682f3",
@@ -1107,6 +1179,22 @@
       ],
       "title": "ASIC Engineer Intern",
       "url": "https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "San Diego",
+      "company": "ASML",
+      "id": "cb1e10dd-7cb0-48fe-aaa6-1653de3b34a3",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-11",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "EUV Software Engineer Intern",
+      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439",
       "zone": "region"
     },
     {
@@ -1125,6 +1213,58 @@
       ],
       "title": "Data Management Science Intern",
       "url": "https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "BNSF Railway",
+      "id": "cfb124ef-fcaf-413e-9659-e14ec78a9ee1",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-11",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Tech Intern",
+      "url": "https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Rescale",
+      "id": "af07732a-9074-4f93-af8a-957675b9b2ad",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-11",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Software Engineer Intern - Agent Platform",
+      "url": "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f/application?embed=true",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Bristol Myers Squibb",
+      "id": "963a736d-97df-4647-b481-0256fa9e397c",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-11",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Data Science Intern - MS/PhD",
+      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Remote---United-States---US/Data-Science-Intern--MS-PhD--Summer-2027_R1608664",
       "zone": "remote"
     },
     {
@@ -1162,22 +1302,6 @@
       "title": "Process Development AI & Data Science Engineer Intern",
       "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331",
       "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "Ascension",
-      "id": "b6a9b27c-f6d7-4cdb-9dae-ab3489c40d15",
-      "miles": null,
-      "new": true,
-      "posted": "2026-12-10",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Data Science Intern",
-      "url": "https://jobs.ascension.org/us/en/job/38800",
-      "zone": "remote"
     },
     {
       "also_remote": false,
@@ -1449,7 +1573,7 @@
       "company": "ASML",
       "id": "6b8f7fe8-83f8-43d3-9fb5-f7c096675149",
       "miles": 102,
-      "new": true,
+      "new": false,
       "posted": "2026-12-04",
       "security": false,
       "sponsorship": "Other",
@@ -1462,10 +1586,28 @@
       "also_remote": false,
       "category": "Software",
       "city": "Remote (US)",
+      "company": "Parsons",
+      "id": "8e2cbe53-f1e9-40ac-b13e-5525a58c8eb8",
+      "miles": null,
+      "new": false,
+      "posted": "2026-12-04",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Spring 2027"
+      ],
+      "title": "Computer Engineering Intern",
+      "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
       "company": "University Corporation for Atmospheric Research",
       "id": "4abe913c-5aad-4235-8bd4-15ae51ff9496",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-04",
       "security": false,
       "sponsorship": "Other",
@@ -1483,7 +1625,7 @@
       "company": "Rescale",
       "id": "0feea282-5624-4bf3-8f10-5263e077bd59",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-04",
       "security": false,
       "sponsorship": "Other",
@@ -1501,7 +1643,7 @@
       "company": "Rescale",
       "id": "701f1b3d-ae3f-4501-b25e-8f2e1520863c",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-04",
       "security": false,
       "sponsorship": "Other",
@@ -1578,6 +1720,22 @@
       ],
       "title": "Test Bench Automation Intern",
       "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Test-Bench-Automation_J-00359232",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "San Diego",
+      "company": "ASML",
+      "id": "bf6dce82-938f-4cf9-a139-4fa75655059d",
+      "miles": 102,
+      "new": false,
+      "posted": "2026-12-01",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Software Engineer Intern",
+      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214",
       "zone": "region"
     },
     {
@@ -1718,40 +1876,6 @@
     },
     {
       "also_remote": false,
-      "category": "Hardware",
-      "city": "San Diego",
-      "company": "ASML",
-      "id": "61a833ef-9a17-4cdc-acc3-7731695da381",
-      "miles": 102,
-      "new": false,
-      "posted": "2026-11-25",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Timing and Energy Software Intern",
-      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Timing-and-Energy-Software_J-00358478",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "San Diego",
-      "company": "ASML",
-      "id": "ea7f53b9-c895-4eaa-ad75-6af0fe802535",
-      "miles": 102,
-      "new": false,
-      "posted": "2026-11-25",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2026"
-      ],
-      "title": "Software Engineer Intern",
-      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00357859",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
       "category": "Product",
       "city": "Remote (US)",
       "company": "Ancestry",
@@ -1872,38 +1996,6 @@
       ],
       "title": "Electronics Engineering Intern",
       "url": "https://seasats.breezy.hr/p/58eb0549bc6d/apply",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "San Diego",
-      "company": "ASML",
-      "id": "4f0a732c-bdd5-450f-85fd-cf6472a424f1",
-      "miles": 102,
-      "new": false,
-      "posted": "2026-11-23",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Data & AI Intern - Controls",
-      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Data---AI--Controls_J-00357861",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "San Diego",
-      "company": "ASML",
-      "id": "dde67f43-110e-4993-9e36-82631550eed4",
-      "miles": 102,
-      "new": false,
-      "posted": "2026-11-23",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "AI Engineer Co-op Intern",
-      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-Op--AI-Engineer_J-00358475",
       "zone": "region"
     },
     {
@@ -2163,25 +2255,6 @@
       "title": "Optical Engineering Intern - Non Product Metrology",
       "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Optical-Engineering--Non-Product-Metrology_J-00355369",
       "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Remote (US)",
-      "company": "The Opus Group",
-      "id": "d174fe5d-9211-4aa0-9ec6-572bc4d1baa5",
-      "miles": null,
-      "new": false,
-      "posted": "2026-11-17",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Winter 2027",
-        "Spring 2027"
-      ],
-      "title": "Interactive Resident",
-      "url": "https://jobs.jobvite.com/theopusgroup/job/oPMUAfwP?nl=1&nl=1&fr=false",
-      "zone": "remote"
     },
     {
       "also_remote": false,
@@ -2519,24 +2592,6 @@
     },
     {
       "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "Fortrea",
-      "id": "de7fe0e3-6022-4f95-a291-1b8cc48f3f10",
-      "miles": null,
-      "new": false,
-      "posted": "2026-11-09",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "AIML Rapid Development Studio Intern",
-      "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Durham/AIML-Rapid-Development-Studio-Internship_266655",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
       "category": "Software",
       "city": "Calabasas",
       "company": "Keysight Technologies",
@@ -2656,6 +2711,22 @@
       "title": "Social Media & Marketing Analyst Intern",
       "url": "https://careers-peraton.icims.com/jobs/171546/job?mobile=true&needsRedirect=false",
       "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Cotiviti",
+      "id": "1497c112-6957-44c5-8912-4b7a454cc4ff",
+      "miles": null,
+      "new": false,
+      "posted": "2026-11-05",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Generative AI/Agentic AI/Research Intern",
+      "url": "https://careers-cotiviti.icims.com/jobs/18929/job?mobile=true&needsRedirect=false",
+      "zone": "remote"
     },
     {
       "also_remote": false,
@@ -3023,22 +3094,6 @@
     },
     {
       "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Costa Mesa",
-      "company": "Anduril",
-      "id": "bad6f9e8-fe91-4660-93ea-5cd96b5e822d",
-      "miles": 51,
-      "new": false,
-      "posted": "2026-10-20",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Finance Data Analyst Intern",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5269977007",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
       "category": "Software",
       "city": "San Diego",
       "company": "AeroVironment",
@@ -3259,6 +3314,22 @@
       "terms": [],
       "title": "Design Verification Engineer Intern",
       "url": "https://www.indie.inc/careers/internships/current-openings/?gh_jid=5265698007",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Aliso Viejo",
+      "company": "Indie",
+      "id": "07aad510-60aa-4f59-a810-1efbb9d74d6f",
+      "miles": 48,
+      "new": false,
+      "posted": "2026-10-14",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Applications Software Developer Intern",
+      "url": "https://www.indie.inc/careers/internships/current-openings/?gh_jid=5265696007",
       "zone": "region"
     },
     {
@@ -3849,24 +3920,6 @@
       "title": "Generative AI Research Engineer Intern",
       "url": "https://careers-cotiviti.icims.com/jobs/20183/job?mobile=true&needsRedirect=false",
       "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "Torrance",
-      "company": "Rivian",
-      "id": "04543f6c-1d02-4612-b3ae-e9955fc11ad9",
-      "miles": 63,
-      "new": false,
-      "posted": "2026-09-17",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Engineering Intern/Co-op - Test and Validation - Charging Products",
-      "url": "https://careers.rivian.com/jobs/33725?icims=1",
-      "zone": "region"
     },
     {
       "also_remote": false,
@@ -4695,24 +4748,6 @@
       "title": "Software Engineering Intern",
       "url": "https://jobs.lever.co/make-rain/b45f954e-19df-45b1-8748-c8ae442a2e8b",
       "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "Cotiviti",
-      "id": "1497c112-6957-44c5-8912-4b7a454cc4ff",
-      "miles": null,
-      "new": false,
-      "posted": "2026-04-15",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2026"
-      ],
-      "title": "Generative AI/Agentic AI/Research Intern",
-      "url": "https://careers-cotiviti.icims.com/jobs/18929/job?mobile=true&needsRedirect=false",
-      "zone": "remote"
     }
   ],
   "near_miles": 45,
