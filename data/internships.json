@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:26:06Z",
+  "generated_at": "2026-12-13T02:02:49Z",
   "items": [
     {
       "also_remote": false,
@@ -550,6 +550,24 @@
       ],
       "title": "Analog Layout Intern - BS",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Irvine",
+      "company": "Marvell",
+      "id": "9cb80a43-fcfd-473d-8145-5aba8bb71782",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-09-21",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Test Engineering Intern",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Test-Engineering-Intern--BS---Summer-2027_2604537",
       "zone": "near"
     },
     {
@@ -1825,22 +1843,6 @@
       "title": "AI & Computational Science Intern",
       "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--AI---Computational-Science--Virtual-Source_J-00359008",
       "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Remote (US)",
-      "company": "Rochester Regional Health",
-      "id": "3c7a8890-4a68-4d74-aea1-3cf42ad70826",
-      "miles": null,
-      "new": false,
-      "posted": "2026-11-30",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Web Applications Co-op",
-      "url": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333",
-      "zone": "remote"
     },
     {
       "also_remote": false,
