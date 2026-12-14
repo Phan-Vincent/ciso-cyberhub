@@ -438,12 +438,12 @@
     {
       "cves_7d": 6370,
       "date": "2026-12-13",
-      "hn_llm": 38,
+      "hn_llm": 39,
       "hn_month": "December 2026",
       "hn_security": 43,
-      "hn_total": 362,
+      "hn_total": 366,
       "kev_30d": 47
     }
   ],
-  "updated": "2026-12-13T02:02:36Z"
+  "updated": "2026-12-13T16:04:30Z"
 }
