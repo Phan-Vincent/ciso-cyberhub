@@ -281,7 +281,7 @@ def domain_page(site, i: int, photos: dict) -> str:
              f'<p class="callout"><b>Frameworks to know:</b> {E(d["frameworks"])}</p></section>')
     body += (f'<section id="day"><h2><span class="label">05</span>A day defending it</h2><p>Four decisions from a real kind of shift. Pick what you would do; each choice is explained.</p>{shift_html(site, d["slug"])}</section>')
     body += ('<section id="practice"><h2><span class="label">06</span>Practice it here</h2><p>Free, in your browser, on CyberHub:</p><div class="df-links">'
-             + ''.join(a(f'{t} →', u, 'button') for t, u in d['practice']) + '</div></section>')
+             + ''.join(a(f'{t} →', u, 'button') for t, u in d['practice']) + '</div>' + _atlas_link(site, d['slug']) + '</section>')
     local = f'<p class="callout">{E(d["local"])}</p>' if d.get('local') else ''
     body += ('<section id="careers"><h2><span class="label">07</span>Careers</h2><p>People who defend this every day:</p><div class="job-tags">'
              + ''.join(f'<span class="tag">{E(c)}</span>' for c in d['careers']) + f'</div>{local}'
@@ -292,6 +292,16 @@ def domain_page(site, i: int, photos: dict) -> str:
              f'{a("All five", "/defend/")}{a(next_d["caption"] + " →", "/defend/" + next_d["slug"] + "/")}</nav>')
     body += '</article></div>'
     return body
+
+
+ATLAS = {'hardware': ('server', 'Take a rack server apart in 3D'), 'infrastructure': ('rack', 'Run attacks through a network rack in 3D'), 'networks': ('rack', 'Watch traffic cross a network rack in 3D')}
+
+
+def _atlas_link(site, slug: str) -> str:
+    if slug not in ATLAS:
+        return ''
+    k, t = ATLAS[slug]
+    return f'<p class="callout at-callout-link"><b>Hardware Atlas:</b> {E(t)}. {site.a("Open the explorer →", f"/atlas/{k}/")}</p>'
 
 
 def overview_page(site, photos: dict) -> str:
