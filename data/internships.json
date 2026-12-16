@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:31:57Z",
+  "generated_at": "2026-12-15T07:43:11Z",
   "items": [
     {
       "also_remote": false,
@@ -35,6 +35,22 @@
       ],
       "title": "IT Data Analyst Intern",
       "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Brea-California-United-States/IT-Data-Analyst-Intern_R1316675",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Orange",
+      "company": "AMETEK",
+      "id": "2e667874-147e-40bc-a266-2cf266805e01",
+      "miles": 41,
+      "new": true,
+      "posted": "2026-12-15",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "AI Automation Intern",
+      "url": "https://jobs.ametek.com/job/Orange-AI-Automation-Intern-CA-92865/1420689600/?ats=successfactors",
       "zone": "near"
     },
     {
@@ -556,6 +572,24 @@
       "also_remote": false,
       "category": "Hardware",
       "city": "Irvine",
+      "company": "Marvell",
+      "id": "8d331a2d-b001-4caa-8b4b-d156010085c0",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-09-21",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Digital IC Design Intern - BS",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2604827",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Irvine",
       "company": "Skyworks",
       "id": "86e7e9fc-3fa3-463a-a07b-ea001ffb6f6c",
       "miles": 45,
@@ -991,24 +1025,6 @@
     },
     {
       "also_remote": false,
-      "category": "Software",
-      "city": "Remote (US)",
-      "company": "Motorola Solutions",
-      "id": "606ffa6b-cd23-4a70-a88e-dfee1837832f",
-      "miles": null,
-      "new": true,
-      "posted": "2026-12-11",
-      "security": true,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Software Engineer Cybersecurity Services Intern",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "El Segundo",
       "company": "The Aerospace Corporation",
@@ -1107,6 +1123,40 @@
       ],
       "title": "Software Engineering Intern - Software Tools and Assurance",
       "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Engineering-Grad-Intern_R016753",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "San Diego",
+      "company": "AMETEK",
+      "id": "e575bfa5-7d0b-442d-9faf-8f9c5c8cdc1a",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-15",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Engineering Automation and AI Intern",
+      "url": "https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "San Diego",
+      "company": "AMETEK",
+      "id": "d681ce12-cd78-42f9-a84a-627d1dce9a38",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-15",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "FPGA Engineer Intern",
+      "url": "https://jobs.ametek.com/job/San-Diego-FPGA-Engineering-Intern-CA-92121/1457438700/?ats=successfactors",
       "zone": "region"
     },
     {
@@ -1638,22 +1688,6 @@
     },
     {
       "also_remote": false,
-      "category": "Software",
-      "city": "Remote (US)",
-      "company": "RTX",
-      "id": "2472978d-ee5c-4534-8ed1-1c8ec9bbeaf7",
-      "miles": null,
-      "new": false,
-      "posted": "2026-12-03",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Software Engineer Co-op",
-      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
       "category": "Product",
       "city": "San Diego",
       "company": "Philips",
@@ -1791,22 +1825,6 @@
       "title": "AI & Computational Science Intern",
       "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--AI---Computational-Science--Virtual-Source_J-00359008",
       "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Remote (US)",
-      "company": "Rochester Regional Health",
-      "id": "3c7a8890-4a68-4d74-aea1-3cf42ad70826",
-      "miles": null,
-      "new": false,
-      "posted": "2026-11-30",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Web Applications Co-op",
-      "url": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333",
-      "zone": "remote"
     },
     {
       "also_remote": false,
@@ -2922,6 +2940,22 @@
       "also_remote": false,
       "category": "Software",
       "city": "Remote (US)",
+      "company": "RTX",
+      "id": "3acab1ad-8c1c-4e51-b8d6-95ea67db24c1",
+      "miles": null,
+      "new": false,
+      "posted": "2026-10-22",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Software Engineer Co-op",
+      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CO-AURORA-S77--16470-E-Hughes-Dr--BLDG-S77/Part-Time-Software-Engineer-Co-op-Remote-_01883451",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
       "company": "Crystal Dynamics",
       "id": "68688728-c254-4961-b5ba-f479aace81a0",
       "miles": null,
@@ -3516,24 +3550,6 @@
     },
     {
       "also_remote": false,
-      "category": "Software",
-      "city": "El Segundo",
-      "company": "Varda Space",
-      "id": "892a9689-16bc-4820-974a-056fab823d5f",
-      "miles": 65,
-      "new": false,
-      "posted": "2026-10-01",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Mission Operations Intern - Summer 2027",
-      "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010682003",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Remote (US)",
       "company": "Datacor",
@@ -3568,24 +3584,6 @@
       "title": "Software Engineering Co-op",
       "url": "https://careers-peraton.icims.com/jobs/171547/job?mobile=true&needsRedirect=false",
       "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "Intel",
-      "id": "8d699dd6-89fb-4c17-8319-47d01a7f9bf3",
-      "miles": null,
-      "new": false,
-      "posted": "2026-09-30",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Winter 2026"
-      ],
-      "title": "Research Scientist Intern - Graphics - ML",
-      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Virtual-US/Research-Scientist-Intern---Graphics--ML_JR0287525",
-      "zone": "remote"
     },
     {
       "also_remote": false,
@@ -3968,24 +3966,6 @@
     {
       "also_remote": false,
       "category": "Hardware",
-      "city": "Torrance",
-      "company": "Antares Nuclear",
-      "id": "ab9d6fe2-4418-4dc1-b625-1960b7c14166",
-      "miles": 63,
-      "new": false,
-      "posted": "2026-09-10",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Electrical Engineer Intern",
-      "url": "https://jobs.ashbyhq.com/Antares/3061297c-a666-47be-a58a-b62881bf183d/application?embed=true",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
       "city": "Carlsbad",
       "company": "L3Harris Technologies",
       "id": "afb3e427-b699-426c-8f7e-dcad458a9c1b",
@@ -4306,6 +4286,24 @@
       "terms": [],
       "title": "Systems Test Engineer Intern",
       "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Systems-Test-Engineer_8390",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "San Diego",
+      "company": "Booz Allen",
+      "id": "097e5358-9e45-41e0-86bc-5289976e1828",
+      "miles": 102,
+      "new": false,
+      "posted": "2026-09-01",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Systems Engineer Intern - Summer Games",
+      "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/University---2027-Summer-Games-Systems-Engineer-Intern---El-Segundo--CA_R0248366",
       "zone": "region"
     },
     {
