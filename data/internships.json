@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:56:54Z",
+  "generated_at": "2026-12-17T08:31:17Z",
   "items": [
     {
       "also_remote": false,
@@ -35,6 +35,40 @@
       ],
       "title": "IT Data Analyst Intern",
       "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Brea-California-United-States/IT-Data-Analyst-Intern_R1316675",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Irvine",
+      "company": "Schneider Electric",
+      "id": "061e91a2-19f4-4bba-9b9c-3d9e41f5d9b8",
+      "miles": 45,
+      "new": true,
+      "posted": "2026-12-16",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "AI/ML Engineer PhD Intern",
+      "url": "https://se.jibeapply.com/jobs/159201?icims=1&lang=en-us",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Irvine",
+      "company": "Schneider Electric",
+      "id": "33a5759f-4527-4fff-87cf-23875e1f3df5",
+      "miles": 45,
+      "new": true,
+      "posted": "2026-12-16",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Engineer Intern",
+      "url": "https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us",
       "zone": "near"
     },
     {
@@ -76,7 +110,7 @@
       "company": "Danaher",
       "id": "66d450d2-ffd0-458d-990b-a4e317c115b9",
       "miles": 45,
-      "new": true,
+      "new": false,
       "posted": "2026-12-09",
       "security": false,
       "sponsorship": "Other",
@@ -92,7 +126,7 @@
       "company": "RAVE Aerospace",
       "id": "e28e5e49-8df3-46f0-afb3-82afbe06f60f",
       "miles": 38,
-      "new": true,
+      "new": false,
       "posted": "2026-12-08",
       "security": false,
       "sponsorship": "Other",
@@ -335,6 +369,42 @@
     },
     {
       "also_remote": false,
+      "category": "Hardware",
+      "city": "Irvine",
+      "company": "Western Digital",
+      "id": "f5e89752-6a73-42f3-8fb4-9b065c8ce9e8",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-11-10",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Hardware Engineering Intern",
+      "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975864",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Irvine",
+      "company": "Western Digital",
+      "id": "d3951cd3-3f6a-4824-81c1-7a07742e7b8b",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-11-10",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Engineering Intern",
+      "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975819",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Orange",
       "company": "Orange County Transportation Authority",
@@ -440,6 +510,60 @@
     },
     {
       "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Irvine",
+      "company": "Rivian and Volkswagen Group Technologies",
+      "id": "9603052b-7458-4f4d-acf0-a95e127b4e26",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-10-23",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Data Engineering Intern - AI & Analytics",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/7967cd44-5469-48b8-b69f-f036e4098464/application?embed=true",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Irvine",
+      "company": "Rivian and Volkswagen Group Technologies",
+      "id": "8ddf59b7-b42c-4118-8298-15293992d364",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-10-23",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Engineer Intern - Vehicle Controls",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c/application?embed=true",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Irvine",
+      "company": "Rivian and Volkswagen Group Technologies",
+      "id": "b24d7620-3341-43b3-9941-d96a5e56a725",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-10-23",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Electromechanical Design Engineering Intern - Summer 2027",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/e05c3bd0-caf9-45c0-98e4-c8944eaf5ac7/application?embed=true",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
       "category": "Software",
       "city": "Irvine",
       "company": "Healthpeak Properties",
@@ -533,6 +657,24 @@
       "also_remote": false,
       "category": "Hardware",
       "city": "Irvine",
+      "company": "Rivian",
+      "id": "8578bf80-9870-40b7-b3b8-cfe9e1202524",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-10-09",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Electrical Hardware Intern - Design & Test",
+      "url": "https://careers.rivian.com/jobs/34307?icims=1&lang=en-us",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Irvine",
       "company": "Skyworks",
       "id": "a127d9b8-66b4-494c-a83d-e80b5db3316b",
       "miles": 45,
@@ -582,6 +724,24 @@
       ],
       "title": "Analog Layout Intern - BS",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "Product",
+      "city": "Irvine",
+      "company": "Qualcomm",
+      "id": "a335488f-54df-4a0f-a3ac-7a72e440c351",
+      "miles": 45,
+      "new": false,
+      "posted": "2026-09-18",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Product Management Intern",
+      "url": "https://qualcomm.eightfold.ai/careers/job/446720741706",
       "zone": "near"
     },
     {
@@ -1125,6 +1285,24 @@
     },
     {
       "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "University of Phoenix",
+      "id": "bd869e43-56d8-4d28-8d64-f036b03e469b",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-17",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Data Engineer Intern",
+      "url": "https://uop.avature.net/careers/JobDetail/26122",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
       "category": "Hardware",
       "city": "Burbank",
       "company": "Crane Co.",
@@ -1143,6 +1321,54 @@
     },
     {
       "also_remote": false,
+      "category": "Product",
+      "city": "San Diego",
+      "company": "Ulteig",
+      "id": "9c31e718-abfb-4e7f-9e46-bc6ab62ae0a4",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-16",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Product Management Intern",
+      "url": "https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=5aa5cd49-3acd-4fe4-9cf5-97ff4c0ea4b9",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "San Diego",
+      "company": "NetraDyne",
+      "id": "c1632ebd-2b48-48d5-8772-9068b62530b0",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-16",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "AI Research & Engineering Intern",
+      "url": "https://www.netradyne.com/company/careers?gh_jid=4763270005",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "San Diego",
+      "company": "ASML",
+      "id": "ef8f841a-4240-4ebd-8a29-b19e60115b87",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-16",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Engineering Intern - Data Science & Computer Vision",
+      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
       "category": "Software",
       "city": "Remote (US)",
       "company": "CareSource",
@@ -1157,6 +1383,40 @@
       ],
       "title": "AI Healthcare Operations Intern",
       "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Pacific Northwest National Laboratory",
+      "id": "544a414a-676c-4613-ae7c-86fe74cbc91b",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-16",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "PhD Intern - Quantum Computing",
+      "url": "https://careers.pnnl.gov/jobs/16190?icims=1&lang=en-us",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Instacart",
+      "id": "517c0cd9-55c8-4547-a9ea-9b2b7bf83dd0",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-16",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2026"
+      ],
+      "title": "Data Science PhD Intern",
+      "url": "https://instacart.careers/job/?gh_jid=8488275",
       "zone": "remote"
     },
     {
@@ -1209,22 +1469,6 @@
       ],
       "title": "Software Development/Engineer Intern",
       "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Remote (US)",
-      "company": "Businessolver",
-      "id": "101315f9-c27d-4ab2-8bf4-111bda2aa65d",
-      "miles": null,
-      "new": true,
-      "posted": "2026-12-15",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Software Engineer Intern",
-      "url": "https://www.businessolver.com/careers/openings/?gh_jid=8487756",
       "zone": "remote"
     },
     {
@@ -1564,7 +1808,7 @@
       "company": "EPRI",
       "id": "23ea0c88-6c4a-40e3-b961-b506a58cf873",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-09",
       "security": false,
       "sponsorship": "Other",
@@ -1582,7 +1826,7 @@
       "company": "Bayesian Health",
       "id": "74492bd2-3b0c-4a10-89bf-4271afe99550",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-09",
       "security": false,
       "sponsorship": "Other",
@@ -1661,24 +1905,6 @@
       "title": "Data Engineer Co-op Intern",
       "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239",
       "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Remote (US)",
-      "company": "University of Phoenix",
-      "id": "ba74c644-11a0-4ad4-8c21-43724acf6fdc",
-      "miles": null,
-      "new": false,
-      "posted": "2026-12-07",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Application Engineer Intern",
-      "url": "https://uop.avature.net/careers/JobDetail/26100",
-      "zone": "remote"
     },
     {
       "also_remote": false,
@@ -2044,24 +2270,6 @@
       ],
       "title": "Product Management Intern",
       "url": "https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741/application?embed=true",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "San Diego",
-      "company": "Seasats",
-      "id": "3c53fcff-20c6-413f-a5dc-2c5080cdf728",
-      "miles": 102,
-      "new": false,
-      "posted": "2026-11-23",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Winter 2027"
-      ],
-      "title": "Electronics Engineering Intern",
-      "url": "https://seasats.breezy.hr/p/58eb0549bc6d/apply",
       "zone": "region"
     },
     {
@@ -3789,6 +3997,96 @@
       ],
       "title": "Machine Learning Engineer Intern",
       "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Machine-Learning-Engineer-Undergrad-Intern_R016667",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "San Diego",
+      "company": "Qualcomm",
+      "id": "957e6de9-903c-49f3-b5f8-b7c6c67ad8f4",
+      "miles": 102,
+      "new": false,
+      "posted": "2026-09-18",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Government Technologies Engineering Intern - Qgov",
+      "url": "https://qualcomm.eightfold.ai/careers/job/446720740540",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "San Diego",
+      "company": "Qualcomm",
+      "id": "88fbea40-e83c-4282-b349-ee92bb29be3f",
+      "miles": 102,
+      "new": false,
+      "posted": "2026-09-18",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Machine Learning and Artificial Intelligence Engineering Intern",
+      "url": "https://qualcomm.eightfold.ai/careers/job/446720740525",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "San Diego",
+      "company": "Qualcomm",
+      "id": "36a7d4f0-ea52-4f1b-9c46-6dffe52d51ad",
+      "miles": 102,
+      "new": false,
+      "posted": "2026-09-18",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Embedded Engineering Intern - Interim Engineering Intern - SW",
+      "url": "https://qualcomm.eightfold.ai/careers/job/446720737089",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "San Diego",
+      "company": "Qualcomm",
+      "id": "f42b1092-da53-437e-b4bf-be0383fdc5ba",
+      "miles": 102,
+      "new": false,
+      "posted": "2026-09-18",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Engineer Intern",
+      "url": "https://qualcomm.eightfold.ai/careers/job/446720740529",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "San Diego",
+      "company": "Qualcomm",
+      "id": "58e2a3a7-5769-484d-bdb1-0eb0638a405d",
+      "miles": 102,
+      "new": false,
+      "posted": "2026-09-18",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Automotive Engineer Intern",
+      "url": "https://qualcomm.eightfold.ai/careers/job/446720740553",
       "zone": "region"
     },
     {
