@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:39:59Z",
+  "generated_at": "2026-12-17T22:09:50Z",
   "items": [
     {
       "also_remote": false,
@@ -1804,6 +1804,24 @@
     {
       "also_remote": false,
       "category": "AI/ML/Data",
+      "city": "Carlsbad",
+      "company": "Callaway Golf",
+      "id": "2247704b-93b0-4876-ad62-d4f545683157",
+      "miles": 71,
+      "new": false,
+      "posted": "2026-12-09",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Business Data Reporting and Analytics Intern",
+      "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
       "city": "Remote (US)",
       "company": "EPRI",
       "id": "23ea0c88-6c4a-40e3-b961-b506a58cf873",
@@ -1844,7 +1862,7 @@
       "company": "Businessolver",
       "id": "9c558558-ee71-49f1-b2e6-a7f6cef769d1",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-09",
       "security": false,
       "sponsorship": "Other",
@@ -4862,24 +4880,6 @@
       ],
       "title": "AI Product Engineer Intern",
       "url": "https://jobs.gusto.com/postings/myemployment-llc-ai-product-engineer-intern-c08d7fd3-115e-46ad-a46f-6c4be1f77263",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "Remote (US)",
-      "company": "PsiQuantum",
-      "id": "6b3ff2a0-0ae4-4f6b-8e17-0a87442dd4e8",
-      "miles": null,
-      "new": false,
-      "posted": "2026-06-23",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2026"
-      ],
-      "title": "System Architecture Intern",
-      "url": "https://www.psiquantum.com/apply?gh_jid=7695577003",
       "zone": "remote"
     },
     {
