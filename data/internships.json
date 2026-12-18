@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:09:50Z",
+  "generated_at": "2026-12-18T08:22:19Z",
   "items": [
     {
       "also_remote": false,
@@ -930,25 +930,6 @@
       "category": "Hardware",
       "city": "Irvine",
       "company": "Skyworks",
-      "id": "e32db610-407f-4227-8414-30ed8774fabd",
-      "miles": 45,
-      "new": false,
-      "posted": "2026-09-03",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Winter 2027",
-        "Spring 2027"
-      ],
-      "title": "RFIC Design Co-op",
-      "url": "https://careers.skyworksinc.com/job/Irvine-RFIC-Design-Co-Op-(WinterSpring-2027)-CA-92617/1426588600/?ats=successfactors",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "Irvine",
-      "company": "Skyworks",
       "id": "f4e0e12d-a5fe-47cd-807d-a88422f4a9f7",
       "miles": 45,
       "new": false,
@@ -1287,6 +1268,24 @@
       "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Remote (US)",
+      "company": "Prosper Global",
+      "id": "87787d35-0687-4c78-9abb-3dc51c952331",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-18",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Winter 2027"
+      ],
+      "title": "Geospatial Analytics & Mapping Intern",
+      "url": "https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
       "company": "University of Phoenix",
       "id": "bd869e43-56d8-4d28-8d64-f036b03e469b",
       "miles": null,
@@ -1299,6 +1298,22 @@
       ],
       "title": "Data Engineer Intern",
       "url": "https://uop.avature.net/careers/JobDetail/26122",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Vanderlande Industries",
+      "id": "a32b719e-b507-4ecd-a63c-bf1fe1fb9826",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-17",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Controls Support Engineer Intern",
+      "url": "https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1",
       "zone": "remote"
     },
     {
@@ -1756,7 +1771,7 @@
       "company": "AstraZeneca",
       "id": "065bb25d-f338-46ad-9d44-6e3d5652789d",
       "miles": 68,
-      "new": true,
+      "new": false,
       "posted": "2026-12-10",
       "security": false,
       "sponsorship": "Other",
@@ -1774,7 +1789,7 @@
       "company": "Cigna Group",
       "id": "2191c3d5-f7e1-4226-8671-f5eee3a33ea5",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-10",
       "security": false,
       "sponsorship": "Other",
@@ -1790,7 +1805,7 @@
       "company": "Ancestry",
       "id": "b57e9c82-acde-41c9-9e7a-f193f8fc4b9f",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-10",
       "security": false,
       "sponsorship": "Other",
@@ -4880,6 +4895,24 @@
       ],
       "title": "AI Product Engineer Intern",
       "url": "https://jobs.gusto.com/postings/myemployment-llc-ai-product-engineer-intern-c08d7fd3-115e-46ad-a46f-6c4be1f77263",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Remote (US)",
+      "company": "PsiQuantum",
+      "id": "6b3ff2a0-0ae4-4f6b-8e17-0a87442dd4e8",
+      "miles": null,
+      "new": false,
+      "posted": "2026-06-23",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2026"
+      ],
+      "title": "System Architecture Intern",
+      "url": "https://www.psiquantum.com/apply?gh_jid=7695577003",
       "zone": "remote"
     },
     {
