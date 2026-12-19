@@ -1,196 +1,196 @@
 {
-  "generated_at": "2026-12-18T22:04:48Z",
+  "generated_at": "2026-12-19T07:59:13Z",
   "models": [
     {
       "created": "2026-12-12",
       "downloads": 90338,
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "likes": 3786,
+      "likes": 3891,
       "org": "deepseek-ai",
       "task": "image-text-to-text",
-      "trending": 3121,
+      "trending": 3182,
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
       "created": "2026-12-16",
       "downloads": 147378,
       "id": "LoyalAI/loyal-6gb",
-      "likes": 481,
+      "likes": 511,
       "org": "LoyalAI",
       "task": "text-generation",
-      "trending": 370,
+      "trending": 388,
       "url": "https://huggingface.co/LoyalAI/loyal-6gb"
     },
     {
       "created": "2026-12-08",
       "downloads": 378110,
       "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "likes": 457,
+      "likes": 488,
       "org": "banyohavlusu23",
       "task": "text-generation",
-      "trending": 269,
+      "trending": 284,
       "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF"
     },
     {
       "created": "2026-12-08",
       "downloads": 19732,
       "id": "Nanbeige/Nanbeige4.3-3B",
-      "likes": 1695,
+      "likes": 1713,
       "org": "Nanbeige",
       "task": "text-generation",
-      "trending": 199,
+      "trending": 178,
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
-    },
-    {
-      "created": "2026-12-10",
-      "downloads": 221095,
-      "id": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
-      "likes": 372,
-      "org": "ego-ai",
-      "task": "text-generation",
-      "trending": 171,
-      "url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF"
     },
     {
       "created": "2026-12-04",
       "downloads": 2322089,
       "id": "strata-engine/Qwen4-35B-A3B-Strata",
-      "likes": 1239,
+      "likes": 1260,
       "org": "strata-engine",
       "task": "text-generation",
-      "trending": 158,
+      "trending": 153,
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata"
-    },
-    {
-      "created": "2026-07-17",
-      "downloads": 8122,
-      "id": "BILGEM-AI/Bilge-9B-base",
-      "likes": 649,
-      "org": "BILGEM-AI",
-      "task": "text-generation",
-      "trending": 147,
-      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base"
-    },
-    {
-      "created": "2026-12-14",
-      "downloads": 6679,
-      "id": "nvidia/Qwen4-35B-A3B-NVFP4",
-      "likes": 247,
-      "org": "nvidia",
-      "task": "text-generation",
-      "trending": 144,
-      "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4"
-    },
-    {
-      "created": "2026-11-20",
-      "downloads": 545,
-      "id": "sabicap/sabi-noema-1.5",
-      "likes": 176,
-      "org": "sabicap",
-      "task": "text-generation",
-      "trending": 135,
-      "url": "https://huggingface.co/sabicap/sabi-noema-1.5"
     },
     {
       "created": "2026-12-17",
       "downloads": 437,
       "id": "GeneralReasoning/Relic-Y2K-20B-Chat",
-      "likes": 140,
+      "likes": 188,
       "org": "GeneralReasoning",
       "task": "text-generation",
-      "trending": 123,
+      "trending": 149,
       "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat"
+    },
+    {
+      "created": "2026-12-14",
+      "downloads": 6679,
+      "id": "nvidia/Qwen4-35B-A3B-NVFP4",
+      "likes": 261,
+      "org": "nvidia",
+      "task": "text-generation",
+      "trending": 148,
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4"
+    },
+    {
+      "created": "2026-12-10",
+      "downloads": 221095,
+      "id": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+      "likes": 387,
+      "org": "ego-ai",
+      "task": "text-generation",
+      "trending": 142,
+      "url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF"
+    },
+    {
+      "created": "2026-07-17",
+      "downloads": 8122,
+      "id": "BILGEM-AI/Bilge-9B-base",
+      "likes": 668,
+      "org": "BILGEM-AI",
+      "task": "text-generation",
+      "trending": 140,
+      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base"
+    },
+    {
+      "created": "2026-11-20",
+      "downloads": 545,
+      "id": "sabicap/sabi-noema-1.5",
+      "likes": 194,
+      "org": "sabicap",
+      "task": "text-generation",
+      "trending": 136,
+      "url": "https://huggingface.co/sabicap/sabi-noema-1.5"
     }
   ],
   "repos": [
     {
       "created": "2026-10-08",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "gain": 231,
+      "gain": 247,
       "language": "Go",
       "license": "AGPL-3.0",
       "name": "BaaRai/ARTEX",
-      "stars": 46098,
+      "stars": 46345,
       "url": "https://github.com/BaaRai/ARTEX"
     },
     {
       "created": "2026-10-29",
       "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 V",
-      "gain": 53,
+      "gain": 89,
       "language": "Python",
       "license": "Apache-2.0",
       "name": "JuneYaooo/rea-video",
-      "stars": 20155,
+      "stars": 20244,
       "url": "https://github.com/JuneYaooo/rea-video"
     },
     {
       "created": "2026-10-03",
       "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-      "gain": 17,
+      "gain": 13,
       "language": "Python",
       "license": "MIT",
       "name": "Jakeschincariol/replica-skill",
-      "stars": 12558,
+      "stars": 12571,
       "url": "https://github.com/Jakeschincariol/replica-skill"
     },
     {
       "created": "2026-09-30",
       "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing",
-      "gain": 3,
+      "gain": 10,
       "language": "Python",
       "license": "MIT",
       "name": "rehan-remade/universal-modder",
-      "stars": 10231,
+      "stars": 10241,
       "url": "https://github.com/rehan-remade/universal-modder"
     },
     {
       "created": "2026-10-25",
       "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Androi",
-      "gain": 9,
+      "gain": 8,
       "language": "TypeScript",
       "license": "MIT",
       "name": "qybaihe/bla",
-      "stars": 8994,
+      "stars": 9002,
       "url": "https://github.com/qybaihe/bla"
     },
     {
       "created": "2026-10-10",
       "description": "Learn cloud security by building it! An open-source homelab teaching Zero Trust, DevSecOps, IaC, and cloud architecture from the ground up.",
-      "gain": 15,
+      "gain": 19,
       "language": "Python",
       "license": "Apache-2.0",
       "name": "ChiefGyk3D/Clouds-Against-Humanity",
-      "stars": 5585,
+      "stars": 5604,
       "url": "https://github.com/ChiefGyk3D/Clouds-Against-Humanity"
     },
     {
       "created": "2026-09-27",
       "description": "Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.",
-      "gain": 6,
+      "gain": 7,
       "language": "TypeScript",
       "license": "MIT",
       "name": "goodnight000/api-anything",
-      "stars": 4536,
+      "stars": 4543,
       "url": "https://github.com/goodnight000/api-anything"
     },
     {
       "created": "2026-10-16",
       "description": "Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. Source-reviewed, English and Chinese.",
-      "gain": 1,
+      "gain": -37,
       "language": "Python",
       "license": "MIT",
       "name": "reacher-z/Awesome-REA",
-      "stars": 4226,
+      "stars": 4189,
       "url": "https://github.com/reacher-z/Awesome-REA"
     },
     {
       "created": "2026-10-09",
       "description": "Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports.",
-      "gain": 3,
+      "gain": 1,
       "language": "Python",
       "license": "CC0-1.0",
       "name": "SubmitGame/awesome-decomp-games",
-      "stars": 3385,
+      "stars": 3386,
       "url": "https://github.com/SubmitGame/awesome-decomp-games"
     },
     {
@@ -200,7 +200,7 @@
       "language": "Python",
       "license": "MIT",
       "name": "N1nEmAn/sapper-v2",
-      "stars": 3110,
+      "stars": 3113,
       "url": "https://github.com/N1nEmAn/sapper-v2"
     }
   ],
@@ -210,11 +210,11 @@
   },
   "spotlight": [
     {
-      "forks": 120535,
+      "forks": 120585,
       "language": "TypeScript",
       "license": "MIT",
       "name": "morluto/rea",
-      "stars": 503911,
+      "stars": 504216,
       "stars_note": "",
       "url": "https://github.com/morluto/rea",
       "why": "Viral this month: an MCP server that gives AI coding agents 170+ reverse-engineering tools for binaries, Electron apps, websites and Android APKs."
