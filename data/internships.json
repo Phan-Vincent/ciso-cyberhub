@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:59:06Z",
+  "generated_at": "2026-12-19T15:29:32Z",
   "items": [
     {
       "also_remote": false,
@@ -1734,7 +1734,7 @@
       "company": "BNSF Railway",
       "id": "cfb124ef-fcaf-413e-9659-e14ec78a9ee1",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-11",
       "security": false,
       "sponsorship": "Other",

@@ -492,12 +492,12 @@
     {
       "cves_7d": 4759,
       "date": "2026-12-19",
-      "hn_llm": 46,
+      "hn_llm": 44,
       "hn_month": "December 2026",
-      "hn_security": 47,
-      "hn_total": 397,
+      "hn_security": 46,
+      "hn_total": 396,
       "kev_30d": 75
     }
   ],
-  "updated": "2026-12-19T07:58:58Z"
+  "updated": "2026-12-19T15:29:26Z"
 }
