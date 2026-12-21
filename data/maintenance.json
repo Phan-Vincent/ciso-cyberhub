@@ -28,65 +28,65 @@
     "requested_at": "2026-12-02T05:02:59Z",
     "status": "pending-human-verification"
   },
-  "link_offset": 96,
+  "link_offset": 12,
   "links": {
     "https://github.com/Azure/PyRIT": {
-      "checked_at": "2026-11-16T16:20:21Z",
+      "checked_at": "2026-12-21T16:02:15Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/Azure/PyRIT#readme": {
-      "checked_at": "2026-11-16T16:20:22Z",
+      "checked_at": "2026-12-21T16:02:15Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/CISOfy/lynis": {
-      "checked_at": "2026-11-16T16:20:23Z",
+      "checked_at": "2026-12-21T16:02:15Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/CISOfy/lynis#readme": {
-      "checked_at": "2026-11-16T16:20:23Z",
+      "checked_at": "2026-12-21T16:02:16Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/Cisco-Talos/clamav": {
-      "checked_at": "2026-11-16T16:20:24Z",
+      "checked_at": "2026-12-21T16:02:16Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/Cisco-Talos/clamav#readme": {
-      "checked_at": "2026-11-16T16:20:24Z",
+      "checked_at": "2026-12-21T16:02:16Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/MISP/MISP": {
-      "checked_at": "2026-11-16T16:20:25Z",
+      "checked_at": "2026-12-21T16:02:17Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/MISP/MISP#readme": {
-      "checked_at": "2026-11-16T16:20:25Z",
+      "checked_at": "2026-12-21T16:02:17Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/NVIDIA/garak": {
-      "checked_at": "2026-11-16T16:20:26Z",
+      "checked_at": "2026-12-21T16:02:18Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/NVIDIA/garak#readme": {
-      "checked_at": "2026-11-16T16:20:26Z",
+      "checked_at": "2026-12-21T16:02:18Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/NationalSecurityAgency/ghidra": {
-      "checked_at": "2026-11-16T16:20:26Z",
+      "checked_at": "2026-12-21T16:02:19Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/NationalSecurityAgency/ghidra#readme": {
-      "checked_at": "2026-11-16T16:20:27Z",
+      "checked_at": "2026-12-21T16:02:19Z",
       "error": null,
       "status": "reachable"
     },
@@ -511,42 +511,42 @@
       "status": "reachable"
     },
     "https://github.com/wazuh/wazuh": {
-      "checked_at": "2026-11-09T16:48:12Z",
+      "checked_at": "2026-12-21T16:02:11Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/wazuh/wazuh#readme": {
-      "checked_at": "2026-11-09T16:48:12Z",
+      "checked_at": "2026-12-21T16:02:11Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/wireshark/wireshark": {
-      "checked_at": "2026-11-09T16:48:13Z",
+      "checked_at": "2026-12-21T16:02:12Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/wireshark/wireshark#readme": {
-      "checked_at": "2026-11-09T16:48:13Z",
+      "checked_at": "2026-12-21T16:02:12Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/zaproxy/zaproxy": {
-      "checked_at": "2026-11-16T16:20:19Z",
+      "checked_at": "2026-12-21T16:02:13Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/zaproxy/zaproxy#readme": {
-      "checked_at": "2026-11-16T16:20:19Z",
+      "checked_at": "2026-12-21T16:02:13Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/zeek/zeek": {
-      "checked_at": "2026-11-16T16:20:20Z",
+      "checked_at": "2026-12-21T16:02:14Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/zeek/zeek#readme": {
-      "checked_at": "2026-11-16T16:20:20Z",
+      "checked_at": "2026-12-21T16:02:14Z",
       "error": null,
       "status": "reachable"
     }
