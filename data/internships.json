@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:50:43Z",
+  "generated_at": "2026-12-22T09:01:16Z",
   "items": [
     {
       "also_remote": false,
@@ -1197,37 +1197,107 @@
     },
     {
       "also_remote": false,
-      "category": "AI/ML/Data",
+      "category": "Software",
       "city": "Remote (US)",
-      "company": "Centific",
-      "id": "a9f06011-99a1-4ea3-b264-dc79fce2ba87",
+      "company": "Seagate Technology",
+      "id": "31e7a081-0dcf-4852-909e-fb11e73f8d07",
       "miles": null,
       "new": true,
-      "posted": "2026-12-21",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Technical Intern - Masters or PhD",
-      "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Technical-Intern--Masters-or-PhD-_JR108563-1",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "San Diego",
-      "company": "Monarch Quantum",
-      "id": "f9e45ed5-346c-4083-9908-22fe3994130c",
-      "miles": 102,
-      "new": true,
-      "posted": "2026-12-18",
+      "posted": "2026-12-22",
       "security": false,
       "sponsorship": "Other",
       "terms": [
         "Summer 2027"
       ],
-      "title": "Technology Track Intern",
-      "url": "https://apply.workable.com/monarch-quantum/j/354B8E0ED9/apply",
+      "title": "Software Engineer Intern - Edge Engineering, Client Software",
+      "url": "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Pasadena",
+      "company": "AMETEK",
+      "id": "af918ecd-69c1-420e-b7dd-9b3086a6000c",
+      "miles": 47,
+      "new": true,
+      "posted": "2026-12-21",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Integrated Production Services Design Intern",
+      "url": "https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1460543100/?ats=successfactors",
       "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Carlsbad",
+      "company": "Callaway Golf",
+      "id": "e9a17446-8dc1-487d-bbf3-e6be24a3be72",
+      "miles": 71,
+      "new": true,
+      "posted": "2026-12-21",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Artificial Intelligence Intern",
+      "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "San Diego",
+      "company": "Element Biosciences",
+      "id": "f86f7e91-c53b-4d47-bfae-2ce5ce9424ad",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-21",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Development Intern",
+      "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "San Diego",
+      "company": "AMETEK",
+      "id": "766789b7-c11a-48d7-8995-d5acb984fc67",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-21",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Electrical Engineer Intern - Power Electronics",
+      "url": "https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Product",
+      "city": "Remote (US)",
+      "company": "Henry Ford Health",
+      "id": "faf608e8-3f9e-446c-94c5-aeb8a6db9995",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-21",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Product Operations Intern - Government Products",
+      "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436",
+      "zone": "remote"
     },
     {
       "also_remote": false,
@@ -1279,24 +1349,6 @@
       ],
       "title": "Geospatial Analytics & Mapping Intern",
       "url": "https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "Biogen",
-      "id": "e5217e17-90e2-41dc-82d1-4ece15675868",
-      "miles": null,
-      "new": true,
-      "posted": "2026-12-18",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Real World Data Analytics Intern",
-      "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
       "zone": "remote"
     },
     {
@@ -2778,6 +2830,24 @@
     },
     {
       "also_remote": false,
+      "category": "Hardware",
+      "city": "Torrance",
+      "company": "Moog",
+      "id": "141dbf1a-3431-4425-9d88-1a10fb649f64",
+      "miles": 63,
+      "new": false,
+      "posted": "2026-11-06",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Electrical Engineering Intern",
+      "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Electrical-Engineering_R-26-19824",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
       "category": "Software",
       "city": "Calabasas",
       "company": "Keysight Technologies",
@@ -3276,24 +3346,6 @@
       "terms": [],
       "title": "Photonics Design Software & Automation Engineer Intern",
       "url": "https://jobs.keysight.com/jobs/54619?icims=1",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Redondo Beach",
-      "company": "Impulse Space",
-      "id": "6d5015af-faac-4bea-9f05-f7226b20c046",
-      "miles": 65,
-      "new": false,
-      "posted": "2026-10-16",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Enterprise Software Engineer Intern",
-      "url": "https://impulsespace.pinpointhq.com/en/postings/66981a77-8e79-4050-9818-4ed4209c5579?ats=pinpointhq",
       "zone": "region"
     },
     {
