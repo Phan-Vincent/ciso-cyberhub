@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:01:45Z",
+  "generated_at": "2026-12-21T19:50:43Z",
   "items": [
     {
       "also_remote": false,
@@ -153,38 +153,6 @@
       ],
       "title": "Product Management Intern",
       "url": "https://apply.workable.com/raveaerospace/j/3DB5554B06/apply",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Brea",
-      "company": "RAVE Aerospace",
-      "id": "c751ffe5-8fde-4dba-b733-68eb474d0e66",
-      "miles": 38,
-      "new": false,
-      "posted": "2026-12-07",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Engineering Analytics Intern",
-      "url": "https://apply.workable.com/raveaerospace/j/181611F66A/apply",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Brea",
-      "company": "RAVE Aerospace",
-      "id": "c1f7b36b-b147-403c-8dd8-ca6a1c1c8bce",
-      "miles": 38,
-      "new": false,
-      "posted": "2026-12-07",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Software Engineering Intern",
-      "url": "https://apply.workable.com/raveaerospace/j/0BCE5B00A6/apply",
       "zone": "near"
     },
     {
@@ -1229,6 +1197,22 @@
     },
     {
       "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Centific",
+      "id": "a9f06011-99a1-4ea3-b264-dc79fce2ba87",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-21",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Technical Intern - Masters or PhD",
+      "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Technical-Intern--Masters-or-PhD-_JR108563-1",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
       "category": "Hardware",
       "city": "San Diego",
       "company": "Monarch Quantum",
@@ -1365,22 +1349,6 @@
       ],
       "title": "Test Engineer Intern - Electrical Test",
       "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Product",
-      "city": "San Diego",
-      "company": "Ulteig",
-      "id": "9c31e718-abfb-4e7f-9e46-bc6ab62ae0a4",
-      "miles": 102,
-      "new": true,
-      "posted": "2026-12-16",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Product Management Intern",
-      "url": "https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=5aa5cd49-3acd-4fe4-9cf5-97ff4c0ea4b9",
       "zone": "region"
     },
     {
@@ -2978,24 +2946,6 @@
       "terms": [],
       "title": "Research Scientist Intern - Video and Edge - Multimedia Lab",
       "url": "https://jobs.bytedance.com/en/position/7701477754169968901/detail",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Torrance",
-      "company": "Divergent Technologies",
-      "id": "5d80b793-a83d-4b0f-abd7-0869dda444b9",
-      "miles": 63,
-      "new": false,
-      "posted": "2026-11-02",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Production Business Intelligence Intern",
-      "url": "https://job-boards.greenhouse.io/divergent/jobs/5393537008",
       "zone": "region"
     },
     {
