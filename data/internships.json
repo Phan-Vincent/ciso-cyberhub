@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:01:16Z",
+  "generated_at": "2026-12-22T17:35:17Z",
   "items": [
     {
       "also_remote": false,
@@ -1336,6 +1336,24 @@
     {
       "also_remote": false,
       "category": "AI/ML/Data",
+      "city": "San Diego",
+      "company": "Element Biosciences",
+      "id": "c25d28e1-efc5-48f1-a32a-2301221e190c",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-18",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "AI Intern",
+      "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
       "city": "Remote (US)",
       "company": "Prosper Global",
       "id": "87787d35-0687-4c78-9abb-3dc51c952331",
@@ -1614,7 +1632,7 @@
       "company": "BioMarin",
       "id": "94646868-eec3-4ebb-96ab-f7d0410181da",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-14",
       "security": false,
       "sponsorship": "Other",
@@ -3346,24 +3364,6 @@
       "terms": [],
       "title": "Photonics Design Software & Automation Engineer Intern",
       "url": "https://jobs.keysight.com/jobs/54619?icims=1",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Moorpark",
-      "company": "AeroVironment",
-      "id": "1138a140-4370-4e0e-8224-e7099e30ae01",
-      "miles": 89,
-      "new": false,
-      "posted": "2026-10-16",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2026"
-      ],
-      "title": "Software Engineer Intern",
-      "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_9094",
       "zone": "region"
     },
     {
