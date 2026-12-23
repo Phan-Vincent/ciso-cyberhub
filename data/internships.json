@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:51:09Z",
+  "generated_at": "2026-12-23T17:24:14Z",
   "items": [
     {
       "also_remote": false,
@@ -1438,24 +1438,6 @@
       "title": "Controls Support Engineer Intern",
       "url": "https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1",
       "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "Burbank",
-      "company": "Crane Co.",
-      "id": "b7b883ca-ced4-4511-b84b-fcafbe262aab",
-      "miles": 56,
-      "new": true,
-      "posted": "2026-12-16",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Test Engineer Intern - Electrical Test",
-      "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012",
-      "zone": "region"
     },
     {
       "also_remote": false,
@@ -3334,6 +3316,22 @@
     },
     {
       "also_remote": false,
+      "category": "Hardware",
+      "city": "San Diego",
+      "company": "AeroVironment",
+      "id": "737b7699-4cd3-419d-a8af-c0e9835eca3e",
+      "miles": 102,
+      "new": false,
+      "posted": "2026-10-20",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Electrical Engineer Intern",
+      "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/San-Diego-CA/Electrical-Engineering-Intern_9143",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
       "category": "Software",
       "city": "Remote (US)",
       "company": "OneEthos",
@@ -4074,6 +4072,24 @@
       "title": "PhD Research Intern - Generalist Embodied Agents Research",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generalist-Embodied-Agents-Research---2027_JR2025103",
       "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Simi Valley",
+      "company": "AeroVironment",
+      "id": "6440ccf7-4004-42c1-aa62-1f2df11117a5",
+      "miles": 84,
+      "new": false,
+      "posted": "2026-09-16",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Test Product Engineering Intern",
+      "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Test-Product-Engineering-Intern_8537",
+      "zone": "region"
     },
     {
       "also_remote": false,
