@@ -23,7 +23,7 @@ const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9.%-]/g, '');
 const num = (v: string) => { const m = v.replace(/,/g, '').match(/-?\d+(?:\.\d+)?/); return m ? Number(m[0]) : NaN; };
 export type DLevel = { id: string; tier: 'Beginner' | 'Intermediate' | 'Advanced'; title: string; q: (k: Kev[], j: Job[]) => string; answer: (k: Kev[], j: Job[]) => string | number;
   check: (v: string, a: string | number) => boolean; set: 'kev' | 'jobs' | 'chart'; hints: string[]; lesson: string };
-const eqNum = (tol: number) => (v: string, a: string | number) => Math.abs(num(v) - Number(a)) <= tol;
+const eqNum = (tol: number) => (v: string, a: string | number) => Math.abs(num(v) - Number(a)) <= tol + 1e-9;
 const eqText = (v: string, a: string | number) => norm(v) === norm(String(a));
 
 export const DLEVELS: DLevel[] = [
