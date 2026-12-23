@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:24:14Z",
+  "generated_at": "2026-12-23T23:03:39Z",
   "items": [
     {
       "also_remote": false,
@@ -96,7 +96,7 @@
       "company": "RAVE Aerospace",
       "id": "dc198cf7-c338-4cf7-9262-b76278e61aa2",
       "miles": 38,
-      "new": true,
+      "new": false,
       "posted": "2026-12-15",
       "security": false,
       "sponsorship": "Other",
@@ -1062,6 +1062,24 @@
     {
       "also_remote": false,
       "category": "AI/ML/Data",
+      "city": "San Diego",
+      "company": "Neurocrine Biosciences",
+      "id": "c35cde84-173e-47f1-8cb1-cc1a3860686c",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-23",
+      "security": true,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "R&D IT Analyst & Applied AI Intern",
+      "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
       "city": "El Segundo",
       "company": "The Aerospace Corporation",
       "id": "8ce759df-3cb0-40d4-b500-41dbd93e5a00",
@@ -1163,6 +1181,58 @@
     },
     {
       "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "San Diego",
+      "company": "Neurocrine Biosciences",
+      "id": "d4529ce3-ca7e-4ad1-bcec-0b22c5095bf6",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-23",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Omnichannel Analytics Intern",
+      "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "San Diego",
+      "company": "Neurocrine Biosciences",
+      "id": "de1abc5c-c906-484c-8bd5-84c8c6405386",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-23",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Clinical Solutions Data Engineering Intern",
+      "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Penta Group",
+      "id": "aaae21a0-d7f7-4f4c-b4c2-33f80550c935",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-23",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Media Intelligence Intern",
+      "url": "https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a/apply",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
       "category": "Software",
       "city": "Simi Valley",
       "company": "AeroVironment",
@@ -1213,22 +1283,6 @@
       ],
       "title": "Software Engineer Intern - Edge Engineering, Client Software",
       "url": "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Remote (US)",
-      "company": "Leidos",
-      "id": "24fb4ac0-dc76-485b-8995-3655af4dd6e2",
-      "miles": null,
-      "new": true,
-      "posted": "2026-12-22",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "AI/Automation Development Intern - Assessment & Authorization",
-      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781",
       "zone": "remote"
     },
     {
@@ -1564,7 +1618,7 @@
       "company": "Akamai Technologies",
       "id": "05479c06-e870-40a1-a45d-6a3f736a79d6",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-15",
       "security": false,
       "sponsorship": "Other",
@@ -1582,7 +1636,7 @@
       "company": "Instacart",
       "id": "0d7a47da-2c4c-45ce-b467-b7d966517506",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-15",
       "security": false,
       "sponsorship": "Other",
@@ -1616,7 +1670,7 @@
       "company": "Instacart",
       "id": "3423c025-fa2a-411c-aea9-26425e5a0136",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-15",
       "security": false,
       "sponsorship": "Other",
@@ -2183,6 +2237,22 @@
       "title": "Upstream Marketing MBA Intern",
       "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933",
       "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Jonas Software",
+      "id": "db8fd6dd-e6c4-4c68-9a74-6e9a8d97dbf3",
+      "miles": null,
+      "new": false,
+      "posted": "2026-11-30",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Software Engineer Intern",
+      "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Software-Engineer---Intern_R55584",
+      "zone": "remote"
     },
     {
       "also_remote": false,
