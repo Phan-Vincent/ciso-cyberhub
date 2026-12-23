@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:12:37Z",
+  "generated_at": "2026-12-23T08:51:09Z",
   "items": [
     {
       "also_remote": false,
@@ -112,7 +112,7 @@
       "company": "AMETEK",
       "id": "2e667874-147e-40bc-a266-2cf266805e01",
       "miles": 41,
-      "new": true,
+      "new": false,
       "posted": "2026-12-15",
       "security": false,
       "sponsorship": "Other",
@@ -190,24 +190,6 @@
       ],
       "title": "UX Prototype Intern",
       "url": "https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-(Internship-Summer-2027)-CA-92618/1455403700/?ats=successfactors",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Irvine",
-      "company": "Revelyst",
-      "id": "82acafcd-20ce-4601-8a04-ab8517a52d71",
-      "miles": 45,
-      "new": false,
-      "posted": "2026-12-02",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Marketing Analyst Intern",
-      "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1",
       "zone": "near"
     },
     {
@@ -404,22 +386,6 @@
       ],
       "title": "Gameplay Engineer Intern",
       "url": "https://obsidian.applytojob.com/apply/zxhj1ePGcR/Gameplay-Engineer-2027-Summer-Internship",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Brea",
-      "company": "Danaher",
-      "id": "14dbefc9-5e7e-42f5-b526-0e0349f60cab",
-      "miles": 38,
-      "new": false,
-      "posted": "2026-10-29",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Application Integration Developer Intern",
-      "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Brea-California-United-States/Intern---Application-Integration-Developer_R1316677",
       "zone": "near"
     },
     {
@@ -1215,6 +1181,24 @@
     },
     {
       "also_remote": false,
+      "category": "Hardware",
+      "city": "San Diego",
+      "company": "Element Biosciences",
+      "id": "60857604-d7da-41fe-8e35-b3a28deaff9a",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-22",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Embedded Systems Intern",
+      "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
       "category": "Software",
       "city": "Remote (US)",
       "company": "Seagate Technology",
@@ -1564,7 +1548,7 @@
       "company": "AMETEK",
       "id": "e575bfa5-7d0b-442d-9faf-8f9c5c8cdc1a",
       "miles": 102,
-      "new": true,
+      "new": false,
       "posted": "2026-12-15",
       "security": false,
       "sponsorship": "Other",
@@ -1582,7 +1566,7 @@
       "company": "AMETEK",
       "id": "d681ce12-cd78-42f9-a84a-627d1dce9a38",
       "miles": 102,
-      "new": true,
+      "new": false,
       "posted": "2026-12-15",
       "security": false,
       "sponsorship": "Other",
@@ -1632,7 +1616,7 @@
       "company": "Angi",
       "id": "7fa0511f-6996-44ee-b5ca-c334415f954d",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-15",
       "security": false,
       "sponsorship": "Other",
@@ -3568,24 +3552,6 @@
       "terms": [],
       "title": "R&D Software Engineer Intern",
       "url": "https://jobs.keysight.com/jobs/54640?icims=1",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Simi Valley",
-      "company": "AeroVironment",
-      "id": "0aeaa670-e813-4bd1-b899-2cd869baf62a",
-      "miles": 84,
-      "new": false,
-      "posted": "2026-10-08",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Autonomy & Robotics Engineer Intern",
-      "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8556",
       "zone": "region"
     },
     {
