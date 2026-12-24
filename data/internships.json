@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:18:29Z",
+  "generated_at": "2026-12-24T22:59:52Z",
   "items": [
     {
       "also_remote": false,
@@ -40,6 +40,22 @@
     {
       "also_remote": false,
       "category": "AI/ML/Data",
+      "city": "Tustin",
+      "company": "Kaiser Permanente",
+      "id": "b4d9854f-0c40-4282-b0fd-61e56e85b0bc",
+      "miles": 42,
+      "new": true,
+      "posted": "2026-12-24",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Data Analytics Intern",
+      "url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655",
+      "zone": "near"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
       "city": "Irvine",
       "company": "Learfield Amplify",
       "id": "57cc8a1b-b03b-4434-a85d-ea4519640146",
@@ -62,7 +78,7 @@
       "company": "Schneider Electric",
       "id": "061e91a2-19f4-4bba-9b9c-3d9e41f5d9b8",
       "miles": 45,
-      "new": true,
+      "new": false,
       "posted": "2026-12-16",
       "security": false,
       "sponsorship": "Other",
@@ -78,7 +94,7 @@
       "company": "Schneider Electric",
       "id": "33a5759f-4527-4fff-87cf-23875e1f3df5",
       "miles": 45,
-      "new": true,
+      "new": false,
       "posted": "2026-12-16",
       "security": false,
       "sponsorship": "Other",
@@ -2434,22 +2450,6 @@
     },
     {
       "also_remote": false,
-      "category": "Software",
-      "city": "El Segundo",
-      "company": "The Aerospace Corporation",
-      "id": "6a09d1f5-a983-4dd7-8ce6-f9d07492dd77",
-      "miles": 65,
-      "new": false,
-      "posted": "2026-11-20",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Software Systems Engineer and Acquisition Intern",
-      "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
       "category": "Hardware",
       "city": "El Segundo",
       "company": "The Aerospace Corporation",
@@ -3588,24 +3588,6 @@
       "terms": [],
       "title": "R&D Software Engineer Intern",
       "url": "https://jobs.keysight.com/jobs/54640?icims=1",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "San Diego",
-      "company": "Axos Bank",
-      "id": "488ec965-4c26-435b-8fb0-f5d676d7cab0",
-      "miles": 102,
-      "new": false,
-      "posted": "2026-10-08",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2026"
-      ],
-      "title": "Automation Analyst Intern",
-      "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Automation-Analyst-Intern_JR5660",
       "zone": "region"
     },
     {
