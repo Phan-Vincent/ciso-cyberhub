@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:56:03Z",
+  "generated_at": "2026-12-24T17:18:29Z",
   "items": [
     {
       "also_remote": false,
@@ -1427,24 +1427,6 @@
       "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Remote (US)",
-      "company": "Prosper Global",
-      "id": "87787d35-0687-4c78-9abb-3dc51c952331",
-      "miles": null,
-      "new": true,
-      "posted": "2026-12-18",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Winter 2027"
-      ],
-      "title": "Geospatial Analytics & Mapping Intern",
-      "url": "https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
       "company": "Biogen",
       "id": "e5217e17-90e2-41dc-82d1-4ece15675868",
       "miles": null,
@@ -1481,22 +1463,6 @@
       "also_remote": false,
       "category": "AI/ML/Data",
       "city": "San Diego",
-      "company": "NetraDyne",
-      "id": "c1632ebd-2b48-48d5-8772-9068b62530b0",
-      "miles": 102,
-      "new": true,
-      "posted": "2026-12-16",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "AI Research & Engineering Intern",
-      "url": "https://www.netradyne.com/company/careers?gh_jid=4763270005",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "San Diego",
       "company": "ASML",
       "id": "ef8f841a-4240-4ebd-8a29-b19e60115b87",
       "miles": 102,
@@ -1516,7 +1482,7 @@
       "company": "CareSource",
       "id": "77e6d126-6390-4314-bfaf-1b5bbba76a0e",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-16",
       "security": false,
       "sponsorship": "Other",
@@ -1994,6 +1960,24 @@
       ],
       "title": "Data Analytics and Generative AI Intern",
       "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "San Diego",
+      "company": "Shield AI",
+      "id": "0c74a352-4296-467a-9bcb-81c9ed7c8465",
+      "miles": 102,
+      "new": false,
+      "posted": "2026-12-07",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Winter 2027"
+      ],
+      "title": "Software Integration Engineer 1 New Grad - Software Integration",
+      "url": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?embed=true",
       "zone": "region"
     },
     {
@@ -2883,6 +2867,22 @@
       "title": "Applied AI Intern",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650662",
       "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Pasadena",
+      "company": "Amazon",
+      "id": "9854fe47-0376-4bed-8cf6-95291828f38f",
+      "miles": 47,
+      "new": false,
+      "posted": "2026-11-06",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Quantum Science Intern - Masters, Quantum Technologies team",
+      "url": "https://amazon.jobs/en/jobs/10598841/2027-quantum-science-internship-masters-quantum-technologies-team",
+      "zone": "region"
     },
     {
       "also_remote": false,
