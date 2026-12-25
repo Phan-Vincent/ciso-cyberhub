@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:05:30Z",
+  "generated_at": "2026-12-25T17:15:36Z",
   "items": [
     {
       "also_remote": false,
@@ -1077,6 +1077,24 @@
     },
     {
       "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Siemens",
+      "id": "23d12c11-28c4-4676-880b-197c39932640",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-25",
+      "security": true,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Infrastructure & Security Software Engineer Intern - Electronic Board Systems",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "San Diego",
       "company": "Neurocrine Biosciences",
@@ -1194,6 +1212,92 @@
       "title": "Software Engineering Intern - Software Tools and Assurance",
       "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Engineering-Grad-Intern_R016753",
       "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Costa Mesa",
+      "company": "Siemens",
+      "id": "d4ae2a36-323b-405a-87a0-793ae2d4e550",
+      "miles": 51,
+      "new": true,
+      "posted": "2026-12-25",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Engineer Intern - Product Engineering Software",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Siemens",
+      "id": "389bda62-0cc1-423a-86ec-af6294b5b6b7",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-25",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Development Intern - Simulation and Test Solutions",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Siemens",
+      "id": "7ea3bd3f-fd42-4f03-8d4c-9e675231b4b7",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-25",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Scientific ML for Fluid Dynamics Simulations Intern",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531764",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Siemens",
+      "id": "1ed6161a-ae2a-4f12-91a3-9861c97e8349",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-25",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "System Simulation and AI-driven Design Engineer Intern",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531763",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Siemens",
+      "id": "441a9b87-7735-4f5a-b3c7-16ae78cfb445",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-25",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Spring 2027"
+      ],
+      "title": "Research Intern - Machine Learning for Power Systems",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530521",
+      "zone": "remote"
     },
     {
       "also_remote": false,
@@ -2031,22 +2135,6 @@
       "title": "Data Science Intern",
       "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
       "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "San Diego",
-      "company": "ASML",
-      "id": "6b8f7fe8-83f8-43d3-9fb5-f7c096675149",
-      "miles": 102,
-      "new": false,
-      "posted": "2026-12-04",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Repair and Reuse Database Intern",
-      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614",
-      "zone": "region"
     },
     {
       "also_remote": false,
