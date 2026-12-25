@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:59:52Z",
+  "generated_at": "2026-12-25T09:05:30Z",
   "items": [
     {
       "also_remote": false,
@@ -1464,7 +1464,7 @@
       "company": "University of Phoenix",
       "id": "bd869e43-56d8-4d28-8d64-f036b03e469b",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-17",
       "security": false,
       "sponsorship": "Other",
@@ -1516,7 +1516,7 @@
       "company": "Pacific Northwest National Laboratory",
       "id": "544a414a-676c-4613-ae7c-86fe74cbc91b",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-16",
       "security": false,
       "sponsorship": "Other",
@@ -1532,7 +1532,7 @@
       "company": "Instacart",
       "id": "517c0cd9-55c8-4547-a9ea-9b2b7bf83dd0",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-16",
       "security": false,
       "sponsorship": "Other",
