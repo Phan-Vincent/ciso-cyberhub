@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:15:36Z",
+  "generated_at": "2026-12-25T23:00:49Z",
   "items": [
     {
       "also_remote": false,
@@ -1297,6 +1297,102 @@
       ],
       "title": "Research Intern - Machine Learning for Power Systems",
       "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530521",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Product",
+      "city": "Remote (US)",
+      "company": "Stellantis",
+      "id": "70e76852-e8dc-4b5a-8600-a79974b5e303",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-25",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Winter 2027",
+        "Spring 2027",
+        "Summer 2027"
+      ],
+      "title": "Brands Student Program Intern - Jeep",
+      "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Stellantis",
+      "id": "433f8fc1-2cb3-4583-a09d-b7a84e5a65e5",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-25",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Winter 2027",
+        "Spring 2027",
+        "Summer 2027"
+      ],
+      "title": "Planning Student Program Intern - Data Analytics",
+      "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Product",
+      "city": "Remote (US)",
+      "company": "Stellantis",
+      "id": "3a7777ea-6929-45b1-99be-cdc60df5cc16",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-25",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Winter 2027",
+        "Spring 2027",
+        "Summer 2027"
+      ],
+      "title": "North America Planning Student Program Intern - Feature Planning",
+      "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Siemens",
+      "id": "e9c4766f-fc38-4d8c-a2b2-592d61be0ae9",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-25",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Spring 2027"
+      ],
+      "title": "Research Intern - Scientific Machine Learning for Physics and Simulation",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530519",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Siemens",
+      "id": "1f7dd77e-9247-4c54-bede-c6594fe61887",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-25",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Spring 2027"
+      ],
+      "title": "Research Intern - Machine Learning for Electronics Design Automation",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530520",
       "zone": "remote"
     },
     {
@@ -3278,24 +3374,6 @@
       ],
       "title": "Applied Scientist Intern - Reinforcement Learning & Optimization - Machine Learning",
       "url": "https://amazon.jobs/en/jobs/10564597/2027-applied-science-internship-reinforcement-learning-optimization-machine-learning-united-states-phd-student-science-recruiting",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Long Beach",
-      "company": "Legence",
-      "id": "7135478b-7b4d-4917-add7-7092fdbdd059",
-      "miles": 57,
-      "new": false,
-      "posted": "2026-10-22",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Software Development Intern - Summer 2027",
-      "url": "https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127",
       "zone": "region"
     },
     {
