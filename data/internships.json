@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:00:49Z",
+  "generated_at": "2026-12-26T08:44:12Z",
   "items": [
     {
       "also_remote": false,
@@ -60,7 +60,7 @@
       "company": "Learfield Amplify",
       "id": "57cc8a1b-b03b-4434-a85d-ea4519640146",
       "miles": 45,
-      "new": true,
+      "new": false,
       "posted": "2026-12-18",
       "security": false,
       "sponsorship": "Other",
@@ -1594,7 +1594,7 @@
       "company": "Accenture",
       "id": "f34f90af-3f20-47ef-9534-ab43010de95f",
       "miles": 102,
-      "new": true,
+      "new": false,
       "posted": "2026-12-18",
       "security": false,
       "sponsorship": "Other",
@@ -1646,7 +1646,7 @@
       "company": "Biogen",
       "id": "e5217e17-90e2-41dc-82d1-4ece15675868",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-18",
       "security": false,
       "sponsorship": "Other",
