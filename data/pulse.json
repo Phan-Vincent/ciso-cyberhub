@@ -1,7 +1,6 @@
 {
   "errors": [
-    "ai_papers_7d: HTTP 500",
-    "hn: TimeoutError"
+    "ai_papers_7d: HTTP 500"
   ],
   "series": [
     {
@@ -552,7 +551,16 @@
       "hn_security": 45,
       "hn_total": 399,
       "kev_30d": 72
+    },
+    {
+      "cves_7d": 3814,
+      "date": "2026-12-26",
+      "hn_llm": 41,
+      "hn_month": "December 2026",
+      "hn_security": 45,
+      "hn_total": 397,
+      "kev_30d": 62
     }
   ],
-  "updated": "2026-12-25T22:59:56Z"
+  "updated": "2026-12-26T08:44:01Z"
 }
