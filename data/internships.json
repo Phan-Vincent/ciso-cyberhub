@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-26T16:28:43Z",
+  "generated_at": "2026-12-26T21:55:59Z",
   "items": [
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Redlands",
+      "company": "City of Redlands",
+      "id": "3b55f1bf-21a7-4d41-95b7-3058e4116005",
+      "miles": 12,
+      "new": false,
+      "posted": "2026-12-09",
+      "security": true,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Work Experience Program Intern - Geographic Information Systems, GIS",
+      "url": "https://www.governmentjobs.com/careers/redlands/jobs/5529500-0",
+      "zone": "near"
+    },
     {
       "also_remote": false,
       "category": "AI/ML/Data",
@@ -1129,6 +1145,24 @@
     },
     {
       "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Publishers Circulation Fulfillment",
+      "id": "6f069745-31e1-45f2-af36-bde65c0a7d96",
+      "miles": null,
+      "new": false,
+      "posted": "2026-12-18",
+      "security": true,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "IT Intern - Software Development",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "El Segundo",
       "company": "The Aerospace Corporation",
@@ -1801,24 +1835,6 @@
       ],
       "title": "Real World Data Analytics Intern",
       "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "University of Phoenix",
-      "id": "bd869e43-56d8-4d28-8d64-f036b03e469b",
-      "miles": null,
-      "new": false,
-      "posted": "2026-12-17",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Data Engineer Intern",
-      "url": "https://uop.avature.net/careers/JobDetail/26122",
       "zone": "remote"
     },
     {
@@ -4455,6 +4471,22 @@
       ],
       "title": "Electrical Engineer Co-op",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236565007",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Torrance",
+      "company": "Navitas Semiconductor",
+      "id": "e113f0c4-223d-448d-bedf-7c78ad2d7e88",
+      "miles": 63,
+      "new": false,
+      "posted": "2026-09-15",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Wafer Yield & Data Analytics Intern",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/3c27575bd9ba1c74b2dffccac98e3f6d/jobs/357156",
       "zone": "region"
     },
     {
