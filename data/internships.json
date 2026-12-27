@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:55:06Z",
+  "generated_at": "2026-12-27T16:59:19Z",
   "items": [
     {
       "also_remote": false,
@@ -1836,6 +1836,22 @@
       "title": "Real World Data Analytics Intern",
       "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
       "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "San Diego",
+      "company": "NetraDyne",
+      "id": "c1632ebd-2b48-48d5-8772-9068b62530b0",
+      "miles": 102,
+      "new": false,
+      "posted": "2026-12-16",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "AI Research & Engineering Intern",
+      "url": "https://www.netradyne.com/company/careers?gh_jid=4763270005",
+      "zone": "region"
     },
     {
       "also_remote": false,
@@ -5119,24 +5135,6 @@
       "title": "Agentic AI Engineer Co-op",
       "url": "https://campbellsoup.wd5.myworkdayjobs.com/externalcareers_globalsite/job/USA---Remote/Agentic-AI-Engineer-Co-Op_Req-66015",
       "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "Software Engineering",
-      "city": "El Segundo",
-      "company": "Rainmaker",
-      "id": "6030164c-e664-402f-979c-959537416807",
-      "miles": 65,
-      "new": false,
-      "posted": "2026-05-01",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2026"
-      ],
-      "title": "Software Engineering Intern",
-      "url": "https://jobs.lever.co/make-rain/b45f954e-19df-45b1-8748-c8ae442a2e8b",
-      "zone": "region"
     }
   ],
   "near_miles": 45,
