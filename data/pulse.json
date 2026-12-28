@@ -1,6 +1,6 @@
 {
   "errors": [
-    "ai_papers_7d: HTTP 500"
+    "ai_papers_7d: TimeoutError"
   ],
   "series": [
     {
@@ -580,5 +580,5 @@
       "kev_30d": 59
     }
   ],
-  "updated": "2026-12-28T09:53:00Z"
+  "updated": "2026-12-28T17:09:26Z"
 }

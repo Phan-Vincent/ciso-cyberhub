@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:53:06Z",
+  "generated_at": "2026-12-28T17:09:43Z",
   "items": [
     {
       "also_remote": false,
@@ -1109,6 +1109,24 @@
     },
     {
       "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "CareSource",
+      "id": "2dd321ff-215f-444e-8318-c743bd542c39",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-28",
+      "security": true,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "2027 Summer Internship - IT Encounter modernization and Automation",
+      "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
       "category": "Software",
       "city": "Remote (US)",
       "company": "Siemens",
@@ -1262,6 +1280,24 @@
       "title": "Software Engineering Intern - Software Tools and Assurance",
       "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Engineering-Grad-Intern_R016753",
       "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "The Opportunity Network",
+      "id": "06f6ab34-4451-4885-8d5e-f5cc6e1cb461",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-28",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Winter 2027"
+      ],
+      "title": "Graduate Intern - Partnerships Data and Evaluation",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3",
+      "zone": "remote"
     },
     {
       "also_remote": false,
@@ -2427,6 +2463,24 @@
       "title": "Data Science Intern",
       "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
       "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Escondido",
+      "company": "San Diego Zoo Wildlife Alliance",
+      "id": "368b8a91-466d-4fd5-a584-97463b771ca3",
+      "miles": 75,
+      "new": false,
+      "posted": "2026-12-04",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Conservation Science Fellow - Population Sustainability, Conservation Technology Lab",
+      "url": "https://jobs.dayforcehcm.com/en-US/sdzwa/CANDIDATEPORTAL/jobs/26367",
+      "zone": "region"
     },
     {
       "also_remote": false,
@@ -5100,6 +5154,22 @@
       ],
       "title": "System Architecture Intern",
       "url": "https://www.psiquantum.com/apply?gh_jid=7695577003",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Adaption Labs",
+      "id": "9999c788-4faa-43a0-9300-8fef2f45873d",
+      "miles": null,
+      "new": false,
+      "posted": "2026-06-17",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Modelling Resident",
+      "url": "https://jobs.ashbyhq.com/adaption/3acd56ba-3085-441e-ba75-e6252ce3d566/application",
       "zone": "remote"
     },
     {
