@@ -28,7 +28,7 @@
     "requested_at": "2026-12-02T05:02:59Z",
     "status": "pending-human-verification"
   },
-  "link_offset": 12,
+  "link_offset": 32,
   "links": {
     "https://github.com/Azure/PyRIT": {
       "checked_at": "2026-12-21T16:02:15Z",
@@ -91,102 +91,102 @@
       "status": "reachable"
     },
     "https://github.com/OISF/suricata": {
-      "checked_at": "2026-11-16T16:20:27Z",
+      "checked_at": "2026-12-28T17:10:02Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/OISF/suricata#readme": {
-      "checked_at": "2026-11-16T16:20:28Z",
+      "checked_at": "2026-12-28T17:10:03Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/OWASP/Nettacker": {
-      "checked_at": "2026-11-16T16:20:28Z",
+      "checked_at": "2026-12-28T17:10:03Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/OWASP/Nettacker#readme": {
-      "checked_at": "2026-11-16T16:20:28Z",
+      "checked_at": "2026-12-28T17:10:03Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/OpenCTI-Platform/opencti": {
-      "checked_at": "2026-11-23T18:41:25Z",
+      "checked_at": "2026-12-28T17:10:03Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/OpenCTI-Platform/opencti#readme": {
-      "checked_at": "2026-11-23T18:41:25Z",
+      "checked_at": "2026-12-28T17:10:03Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/Security-Onion-Solutions/securityonion": {
-      "checked_at": "2026-11-23T18:41:26Z",
+      "checked_at": "2026-12-28T17:10:04Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/Security-Onion-Solutions/securityonion#readme": {
-      "checked_at": "2026-11-23T18:41:26Z",
+      "checked_at": "2026-12-28T17:10:04Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/SigmaHQ/sigma": {
-      "checked_at": "2026-11-23T18:41:27Z",
+      "checked_at": "2026-12-28T17:10:04Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/SigmaHQ/sigma#readme": {
-      "checked_at": "2026-11-23T18:41:27Z",
+      "checked_at": "2026-12-28T17:10:04Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/UKGovernmentBEIS/inspect_ai": {
-      "checked_at": "2026-11-23T18:41:27Z",
+      "checked_at": "2026-12-28T17:10:05Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/UKGovernmentBEIS/inspect_ai#readme": {
-      "checked_at": "2026-11-23T18:41:27Z",
+      "checked_at": "2026-12-28T17:10:05Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/Velocidex/velociraptor": {
-      "checked_at": "2026-11-23T18:41:28Z",
+      "checked_at": "2026-12-28T17:10:05Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/Velocidex/velociraptor#readme": {
-      "checked_at": "2026-11-23T18:41:28Z",
+      "checked_at": "2026-12-28T17:10:05Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/VirusTotal/yara": {
-      "checked_at": "2026-11-23T18:41:29Z",
+      "checked_at": "2026-12-28T17:10:05Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/VirusTotal/yara#readme": {
-      "checked_at": "2026-11-23T18:41:29Z",
+      "checked_at": "2026-12-28T17:10:05Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/WithSecureLabs/chainsaw": {
-      "checked_at": "2026-11-23T18:41:29Z",
+      "checked_at": "2026-12-28T17:10:05Z",
       "error": "Redirect requires source configuration review",
       "status": "needs-review"
     },
     "https://github.com/WithSecureLabs/chainsaw#readme": {
-      "checked_at": "2026-11-23T18:41:29Z",
+      "checked_at": "2026-12-28T17:10:05Z",
       "error": "Redirect requires source configuration review",
       "status": "needs-review"
     },
     "https://github.com/Yamato-Security/hayabusa": {
-      "checked_at": "2026-11-23T18:41:30Z",
+      "checked_at": "2026-12-28T17:10:06Z",
       "error": null,
       "status": "reachable"
     },
     "https://github.com/Yamato-Security/hayabusa#readme": {
-      "checked_at": "2026-11-23T18:41:30Z",
+      "checked_at": "2026-12-28T17:10:06Z",
       "error": null,
       "status": "reachable"
     },
