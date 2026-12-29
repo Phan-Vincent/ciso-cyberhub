@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:09:43Z",
+  "generated_at": "2026-12-28T20:51:20Z",
   "items": [
     {
       "also_remote": false,
@@ -83,24 +83,6 @@
       "terms": [],
       "title": "Data Analytics Intern",
       "url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Irvine",
-      "company": "Learfield Amplify",
-      "id": "57cc8a1b-b03b-4434-a85d-ea4519640146",
-      "miles": 45,
-      "new": false,
-      "posted": "2026-12-18",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Marketing Data & Analyst Intern",
-      "url": "https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1",
       "zone": "near"
     },
     {
@@ -1283,6 +1265,42 @@
     },
     {
       "also_remote": false,
+      "category": "Hardware",
+      "city": "San Diego",
+      "company": "Murata Americas",
+      "id": "e2c45910-9670-4755-a59f-d9754691aba3",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-28",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Fall 2026"
+      ],
+      "title": "RFIC Design Intern",
+      "url": "https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1434048800/?ats=successfactors",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "San Diego",
+      "company": "Murata Americas",
+      "id": "4359ea68-0af1-42ba-a179-8195a0d5df76",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-28",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Spring 2027"
+      ],
+      "title": "Analog Design Intern",
+      "url": "https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Remote (US)",
       "company": "The Opportunity Network",
@@ -1297,6 +1315,70 @@
       ],
       "title": "Graduate Intern - Partnerships Data and Evaluation",
       "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Trinzic",
+      "id": "eb53aa20-2c94-498f-a1d4-dbc7d65c298c",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-28",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Software Application Developer Intern",
+      "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Trinzic",
+      "id": "6332e653-e93e-4031-a9dd-5dce9796d8db",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-28",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Software Application Developer Intern - GOES-R Series Satellites",
+      "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Remote---US/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002568",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Trinzic",
+      "id": "0e76eeaf-6fbe-4324-87ba-1e4b4c8da2c0",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-28",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Software Application Developer Intern - GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S)",
+      "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Trinzic",
+      "id": "4ccd94ae-93be-4a98-8f45-4a9548a3ce05",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-28",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Software Application Developer Intern - Total Operational Weather Readiness-Satellites (TOWR-S)",
+      "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572",
       "zone": "remote"
     },
     {
@@ -2359,22 +2441,6 @@
     },
     {
       "also_remote": false,
-      "category": "Product",
-      "city": "Remote (US)",
-      "company": "Businessolver",
-      "id": "9c558558-ee71-49f1-b2e6-a7f6cef769d1",
-      "miles": null,
-      "new": false,
-      "posted": "2026-12-09",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Product Manager Intern - Accounting Majors",
-      "url": "https://www.businessolver.com/careers/openings/?gh_jid=8360510",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
       "category": "Hardware",
       "city": "San Diego",
       "company": "Noblis",
@@ -2444,24 +2510,6 @@
       ],
       "title": "Software Engineer Intern",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "Underwriters Laboratories",
-      "id": "4086daaa-9c7d-431c-99b0-11b9e21952b8",
-      "miles": null,
-      "new": false,
-      "posted": "2026-12-07",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Data Science Intern",
-      "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
       "zone": "remote"
     },
     {
@@ -4836,24 +4884,6 @@
       "category": "Quant",
       "city": "Newport Beach",
       "company": "PIMCO",
-      "id": "cfcaab3a-1ece-4f3d-80ca-21da950ffc74",
-      "miles": 52,
-      "new": false,
-      "posted": "2026-09-01",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Quant Research Analyst Intern - Client Solutions & Analytics",
-      "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/XMLNAME-2027-Summer-Intern---Masters-Quant-Research-Analyst--Client-Solutions---Analytics--US_R106816",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Quant",
-      "city": "Newport Beach",
-      "company": "PIMCO",
       "id": "efcafcd9-df8e-481e-9264-d67a0345bf68",
       "miles": 52,
       "new": false,
@@ -4865,6 +4895,24 @@
       ],
       "title": "Quantitative Portfolio Management Intern",
       "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/XMLNAME-2027-PhD-Summer-Intern---Quantitative-Portfolio-Management_R106830",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Quant",
+      "city": "Newport Beach",
+      "company": "PIMCO",
+      "id": "b0e0dc49-a912-453a-adaa-9778ac12d391",
+      "miles": 52,
+      "new": false,
+      "posted": "2026-09-01",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Quant Research Analyst Intern - Client Solutions & Analytics",
+      "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/XMLNAME-2027-Summer-Intern---PhD-Quant-Research-Analyst--Client-Solutions---Analytics--US_R106815",
       "zone": "region"
     },
     {
