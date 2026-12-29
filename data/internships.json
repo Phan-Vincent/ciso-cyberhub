@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:51:20Z",
+  "generated_at": "2026-12-29T09:41:08Z",
   "items": [
     {
       "also_remote": false,
@@ -1265,6 +1265,58 @@
     },
     {
       "also_remote": false,
+      "category": "Quant",
+      "city": "Santa Monica",
+      "company": "ALTREN AI",
+      "id": "9afdd24d-11ee-4a69-8076-8aafd1ac2843",
+      "miles": 68,
+      "new": true,
+      "posted": "2026-12-29",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "AI Data Science Intern",
+      "url": "https://apply.workable.com/altrenai/j/AC536E5EE2/apply",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Santa Monica",
+      "company": "ALTREN AI",
+      "id": "5864e97a-6530-4180-9e1f-9ba8c6bc8bf9",
+      "miles": 68,
+      "new": true,
+      "posted": "2026-12-29",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "AI Data Science Intern - Simulation Optimization and Reinforcement Learning",
+      "url": "https://apply.workable.com/altrenai/j/263B34D737/apply",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Hardware",
+      "city": "Pasadena",
+      "company": "AMETEK",
+      "id": "937d2288-4aac-4f0b-8325-25491bd5d80f",
+      "miles": 47,
+      "new": true,
+      "posted": "2026-12-28",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Integrated Production Services Design Intern",
+      "url": "https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1461499500/?ats=successfactors",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
       "category": "Hardware",
       "city": "San Diego",
       "company": "Murata Americas",
@@ -1379,6 +1431,24 @@
       "terms": [],
       "title": "Software Application Developer Intern - Total Operational Weather Readiness-Satellites (TOWR-S)",
       "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Remote (US)",
+      "company": "Mobius Logic",
+      "id": "60c0b1d6-bda5-4811-92ec-728d03e44766",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-28",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Computational Research & Autonomous Systems Intern",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845",
       "zone": "remote"
     },
     {
@@ -1798,40 +1868,6 @@
       "title": "Software Engineer Intern - Edge Engineering, Client Software",
       "url": "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors",
       "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "Pasadena",
-      "company": "AMETEK",
-      "id": "af918ecd-69c1-420e-b7dd-9b3086a6000c",
-      "miles": 47,
-      "new": true,
-      "posted": "2026-12-21",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Integrated Production Services Design Intern",
-      "url": "https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1460543100/?ats=successfactors",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Carlsbad",
-      "company": "Callaway Golf",
-      "id": "e9a17446-8dc1-487d-bbf3-e6be24a3be72",
-      "miles": 71,
-      "new": true,
-      "posted": "2026-12-21",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Artificial Intelligence Intern",
-      "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029",
-      "zone": "region"
     },
     {
       "also_remote": false,
