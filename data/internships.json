@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:41:08Z",
+  "generated_at": "2026-12-29T18:06:18Z",
   "items": [
     {
       "also_remote": false,
@@ -670,24 +670,6 @@
       ],
       "title": "Analog Layout Intern - BS",
       "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Analog-Layout-Intern--BS---Summer-2027_2604735-1",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
-      "category": "Product",
-      "city": "Irvine",
-      "company": "Qualcomm",
-      "id": "a335488f-54df-4a0f-a3ac-7a72e440c351",
-      "miles": 45,
-      "new": false,
-      "posted": "2026-09-18",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Product Management Intern",
-      "url": "https://qualcomm.eightfold.ai/careers/job/446720741706",
       "zone": "near"
     },
     {
@@ -1910,7 +1892,7 @@
       "company": "Henry Ford Health",
       "id": "faf608e8-3f9e-446c-94c5-aeb8a6db9995",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-21",
       "security": false,
       "sponsorship": "Other",
@@ -2022,24 +2004,6 @@
       "title": "Engineering Intern - Data Science & Computer Vision",
       "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796",
       "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Remote (US)",
-      "company": "CareSource",
-      "id": "77e6d126-6390-4314-bfaf-1b5bbba76a0e",
-      "miles": null,
-      "new": false,
-      "posted": "2026-12-16",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "AI Healthcare Operations Intern",
-      "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126",
-      "zone": "remote"
     },
     {
       "also_remote": false,
