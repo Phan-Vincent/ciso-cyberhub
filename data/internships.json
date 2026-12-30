@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:42:07Z",
+  "generated_at": "2026-12-30T23:40:38Z",
   "items": [
     {
       "also_remote": false,
@@ -67,22 +67,6 @@
       "terms": [],
       "title": "Electrical Engineering Intern",
       "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0843a56f5018444553020079d&id=8a7885a8a1f5f45301a20fb07e8f5272",
-      "zone": "near"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Tustin",
-      "company": "Kaiser Permanente",
-      "id": "b4d9854f-0c40-4282-b0fd-61e56e85b0bc",
-      "miles": 42,
-      "new": true,
-      "posted": "2026-12-24",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Data Analytics Intern",
-      "url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655",
       "zone": "near"
     },
     {
@@ -1229,6 +1213,40 @@
     },
     {
       "also_remote": false,
+      "category": "Hardware",
+      "city": "Torrance",
+      "company": "Moog",
+      "id": "31cefeaa-484d-41a4-b2bf-e01803e2c9bf",
+      "miles": 63,
+      "new": true,
+      "posted": "2026-12-30",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Software Engineer Intern",
+      "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "San Diego",
+      "company": "MITRE",
+      "id": "6a9c543f-25ba-4584-b576-e3b71e9c2a8a",
+      "miles": 102,
+      "new": true,
+      "posted": "2026-12-30",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "AI Solutions Architect Intern",
+      "url": "https://careers.mitre.org/us/en/job/R117733",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
       "category": "Quant",
       "city": "Santa Monica",
       "company": "ALTREN AI",
@@ -1872,7 +1890,7 @@
       "company": "Element Biosciences",
       "id": "60857604-d7da-41fe-8e35-b3a28deaff9a",
       "miles": 102,
-      "new": true,
+      "new": false,
       "posted": "2026-12-22",
       "security": false,
       "sponsorship": "Other",
@@ -1900,6 +1918,24 @@
       "title": "Software Engineer Intern - Edge Engineering, Client Software",
       "url": "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors",
       "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "AI/ML/Data",
+      "city": "Carlsbad",
+      "company": "Callaway Golf",
+      "id": "e9a17446-8dc1-487d-bbf3-e6be24a3be72",
+      "miles": 71,
+      "new": false,
+      "posted": "2026-12-21",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Artificial Intelligence Intern",
+      "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029",
+      "zone": "region"
     },
     {
       "also_remote": false,
@@ -3434,6 +3470,24 @@
     },
     {
       "also_remote": false,
+      "category": "Hardware",
+      "city": "Torrance",
+      "company": "Moog",
+      "id": "141dbf1a-3431-4425-9d88-1a10fb649f64",
+      "miles": 63,
+      "new": false,
+      "posted": "2026-11-06",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [
+        "Summer 2027"
+      ],
+      "title": "Electrical Engineering Intern",
+      "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Electrical-Engineering_R-26-19824",
+      "zone": "region"
+    },
+    {
+      "also_remote": false,
       "category": "Software",
       "city": "Calabasas",
       "company": "Keysight Technologies",
@@ -3603,24 +3657,6 @@
       "title": "Research Scientist Intern - Video and Edge - Multimedia Lab",
       "url": "https://jobs.bytedance.com/en/position/7701477754169968901/detail",
       "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "CareSource",
-      "id": "85296cc2-e177-4e6b-a942-962f6643c9b5",
-      "miles": null,
-      "new": false,
-      "posted": "2026-11-03",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Data Science Intern",
-      "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Data-Science-Intern_R14306",
-      "zone": "remote"
     },
     {
       "also_remote": false,
@@ -3810,22 +3846,6 @@
       ],
       "title": "Business Operations Engineer Intern",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271672007",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Hardware",
-      "city": "El Segundo",
-      "company": "The Aerospace Corporation",
-      "id": "3c5aa30b-a574-4c60-b5bb-5d75268f2945",
-      "miles": 65,
-      "new": false,
-      "posted": "2026-10-21",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [],
-      "title": "Embedded Software Engineer Grad Intern",
-      "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Embedded-Software-Engineering-Grad-Intern_R016950",
       "zone": "region"
     },
     {
