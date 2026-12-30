@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:43:32Z",
+  "generated_at": "2026-12-30T09:24:24Z",
   "items": [
     {
       "also_remote": false,
@@ -1301,6 +1301,38 @@
     },
     {
       "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Qualitest",
+      "id": "7a96e9a3-bd1e-4fb6-8910-7c6ce34b490a",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-29",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Enablement/Center of Excellence Intern",
+      "url": "https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Qualitest",
+      "id": "964271e2-6aac-4348-ad5c-8d07a686ea30",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-29",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Enablement Intern - AI Center of Excellence",
+      "url": "https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors",
+      "zone": "remote"
+    },
+    {
+      "also_remote": false,
       "category": "Hardware",
       "city": "Pasadena",
       "company": "AMETEK",
@@ -1822,7 +1854,7 @@
       "company": "AeroVironment",
       "id": "f82a9f29-9d04-4082-8584-c886e1f91265",
       "miles": 84,
-      "new": true,
+      "new": false,
       "posted": "2026-12-22",
       "security": false,
       "sponsorship": "Other",
@@ -1858,7 +1890,7 @@
       "company": "Seagate Technology",
       "id": "31e7a081-0dcf-4852-909e-fb11e73f8d07",
       "miles": null,
-      "new": true,
+      "new": false,
       "posted": "2026-12-22",
       "security": false,
       "sponsorship": "Other",
