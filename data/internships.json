@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:40:38Z",
+  "generated_at": "2026-12-31T09:30:42Z",
   "items": [
     {
       "also_remote": false,
@@ -1080,7 +1080,7 @@
       "company": "Neurocrine Biosciences",
       "id": "c35cde84-173e-47f1-8cb1-cc1a3860686c",
       "miles": 102,
-      "new": true,
+      "new": false,
       "posted": "2026-12-23",
       "security": true,
       "sponsorship": "Other",
@@ -1244,6 +1244,22 @@
       "title": "AI Solutions Architect Intern",
       "url": "https://careers.mitre.org/us/en/job/R117733",
       "zone": "region"
+    },
+    {
+      "also_remote": false,
+      "category": "Software",
+      "city": "Remote (US)",
+      "company": "Qualitest",
+      "id": "b4e2e050-691f-4833-8da0-0b725c8c0f22",
+      "miles": null,
+      "new": true,
+      "posted": "2026-12-30",
+      "security": false,
+      "sponsorship": "Other",
+      "terms": [],
+      "title": "Software Development Intern",
+      "url": "https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors",
+      "zone": "remote"
     },
     {
       "also_remote": false,
@@ -1820,7 +1836,7 @@
       "company": "Neurocrine Biosciences",
       "id": "d4529ce3-ca7e-4ad1-bcec-0b22c5095bf6",
       "miles": 102,
-      "new": true,
+      "new": false,
       "posted": "2026-12-23",
       "security": false,
       "sponsorship": "Other",
@@ -1838,7 +1854,7 @@
       "company": "Neurocrine Biosciences",
       "id": "de1abc5c-c906-484c-8bd5-84c8c6405386",
       "miles": 102,
-      "new": true,
+      "new": false,
       "posted": "2026-12-23",
       "security": false,
       "sponsorship": "Other",
@@ -5073,24 +5089,6 @@
       ],
       "title": "AI Research Intern - Foundation Models",
       "url": "https://jobs.ashbyhq.com/graymatter-robotics/dea0f08d-ebf5-4e55-b9cb-e6302014f429/application?embed=true",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Costa Mesa",
-      "company": "Crowe",
-      "id": "9c648fd4-14e8-4044-af8a-cf68219f8195",
-      "miles": 51,
-      "new": false,
-      "posted": "2026-08-14",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2026"
-      ],
-      "title": "Machine Learning Intern",
-      "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Machine-Learning-Intern_R-71005",
       "zone": "region"
     },
     {
