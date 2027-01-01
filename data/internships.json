@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:40:16Z",
+  "generated_at": "2027-01-01T09:52:03Z",
   "items": [
     {
       "also_remote": false,
@@ -1778,24 +1778,6 @@
     {
       "also_remote": false,
       "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "Siemens",
-      "id": "e9c4766f-fc38-4d8c-a2b2-592d61be0ae9",
-      "miles": null,
-      "new": true,
-      "posted": "2026-12-25",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Spring 2027"
-      ],
-      "title": "Research Intern - Scientific Machine Learning for Physics and Simulation",
-      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530519",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
       "city": "San Diego",
       "company": "Neurocrine Biosciences",
       "id": "d4529ce3-ca7e-4ad1-bcec-0b22c5095bf6",
@@ -2387,24 +2369,6 @@
     },
     {
       "also_remote": false,
-      "category": "Software",
-      "city": "Burbank",
-      "company": "Sphere Entertainment Co.",
-      "id": "cebbe8f9-49eb-4bc9-a771-c746c20810b6",
-      "miles": 56,
-      "new": false,
-      "posted": "2026-12-10",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Technology Operations Graduate Student Associate Intern",
-      "url": "https://www.sphereentertainmentco.com/job/5321548007?gh_jid=5321548007",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Santa Monica",
       "company": "AstraZeneca",
@@ -2928,24 +2892,6 @@
       "terms": [],
       "title": "Business Administration Intern",
       "url": "https://citjpl.wd5.myworkdayjobs.com/Jobs/job/JPL-Campus/Business-Administration-Academic-Part-time-Intern_R6311",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
-      "category": "Software",
-      "city": "Torrance",
-      "company": "EP Wealth Advisors",
-      "id": "513802ee-1c64-4abf-bab6-8b1bb6e754ec",
-      "miles": 63,
-      "new": false,
-      "posted": "2026-11-20",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Data AI Engineer Intern",
-      "url": "https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply",
       "zone": "region"
     },
     {
