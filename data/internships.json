@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:52:32Z",
+  "generated_at": "2027-01-02T09:14:57Z",
   "items": [
     {
       "also_remote": false,
@@ -1263,24 +1263,6 @@
     },
     {
       "also_remote": false,
-      "category": "Quant",
-      "city": "Santa Monica",
-      "company": "ALTREN AI",
-      "id": "9afdd24d-11ee-4a69-8076-8aafd1ac2843",
-      "miles": 68,
-      "new": true,
-      "posted": "2026-12-29",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "AI Data Science Intern",
-      "url": "https://apply.workable.com/altrenai/j/AC536E5EE2/apply",
-      "zone": "region"
-    },
-    {
-      "also_remote": false,
       "category": "AI/ML/Data",
       "city": "Santa Monica",
       "company": "ALTREN AI",
@@ -2019,24 +2001,6 @@
       ],
       "title": "Real World Data Analytics Intern",
       "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
-      "zone": "remote"
-    },
-    {
-      "also_remote": false,
-      "category": "AI/ML/Data",
-      "city": "Remote (US)",
-      "company": "University of Phoenix",
-      "id": "bd869e43-56d8-4d28-8d64-f036b03e469b",
-      "miles": null,
-      "new": false,
-      "posted": "2026-12-17",
-      "security": false,
-      "sponsorship": "Other",
-      "terms": [
-        "Summer 2027"
-      ],
-      "title": "Data Engineer Intern",
-      "url": "https://uop.avature.net/careers/JobDetail/26122",
       "zone": "remote"
     },
     {
